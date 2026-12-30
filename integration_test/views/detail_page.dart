@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/presentation/shared/details/detail_section.dart';
+import 'package:leyline/presentation/shared/details/detail_section.dart';
 
 import '../extensions/widget_tester_extensions.dart';
 import 'base_page.dart';

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/weapon_type_extensions.dart';
-import 'package:shiori/presentation/shared/bottom_sheets/bottom_sheet_title.dart';
-import 'package:shiori/presentation/shared/extensions/element_type_extensions.dart';
-import 'package:shiori/presentation/shared/shiori_icons.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/weapon_type_extensions.dart';
+import 'package:leyline/presentation/shared/bottom_sheets/bottom_sheet_title.dart';
+import 'package:leyline/presentation/shared/extensions/element_type_extensions.dart';
+import 'package:leyline/presentation/shared/shiori_icons.dart';
 
 import '../extensions/widget_tester_extensions.dart';
 import 'base_page.dart';

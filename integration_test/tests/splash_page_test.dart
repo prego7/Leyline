@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/presentation/shared/utils/toast_utils.dart';
+import 'package:leyline/presentation/shared/utils/toast_utils.dart';
 
 import '../views/views.dart';
 

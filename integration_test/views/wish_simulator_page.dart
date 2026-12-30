@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/presentation/wish_simulator/widgets/banner_top_image.dart';
-import 'package:shiori/presentation/wish_simulator/widgets/wish_button.dart';
-import 'package:shiori/presentation/wish_simulator/widgets/wish_result_item.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/presentation/wish_simulator/widgets/banner_top_image.dart';
+import 'package:leyline/presentation/wish_simulator/widgets/wish_button.dart';
+import 'package:leyline/presentation/wish_simulator/widgets/wish_result_item.dart';
 
 import '../extensions/widget_tester_extensions.dart';
 import 'views.dart';

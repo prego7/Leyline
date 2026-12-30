@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/presentation/wish_banner_history/widgets/grouped_banner_period.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/presentation/wish_banner_history/widgets/grouped_banner_period.dart';
 
 import '../views/views.dart';
 

@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/presentation/calculator_asc_materials/widgets/add_edit_item_bottom_sheet.dart';
-import 'package:shiori/presentation/calculator_asc_materials/widgets/item_card.dart';
-import 'package:shiori/presentation/calculator_asc_materials/widgets/session_list_item.dart';
-import 'package:shiori/presentation/calculator_asc_materials/widgets/skill_item.dart';
-import 'package:shiori/presentation/characters/widgets/character_card.dart';
-import 'package:shiori/presentation/shared/bottom_sheets/bottom_sheet_title.dart';
-import 'package:shiori/presentation/shared/shiori_icons.dart';
-import 'package:shiori/presentation/weapons/widgets/weapon_card.dart';
+import 'package:leyline/presentation/calculator_asc_materials/widgets/add_edit_item_bottom_sheet.dart';
+import 'package:leyline/presentation/calculator_asc_materials/widgets/item_card.dart';
+import 'package:leyline/presentation/calculator_asc_materials/widgets/session_list_item.dart';
+import 'package:leyline/presentation/calculator_asc_materials/widgets/skill_item.dart';
+import 'package:leyline/presentation/characters/widgets/character_card.dart';
+import 'package:leyline/presentation/shared/bottom_sheets/bottom_sheet_title.dart';
+import 'package:leyline/presentation/shared/shiori_icons.dart';
+import 'package:leyline/presentation/weapons/widgets/weapon_card.dart';
 
 import '../extensions/widget_tester_extensions.dart';
 import 'views.dart';

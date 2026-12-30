@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/presentation/custom_build/widgets/artifact_row.dart';
-import 'package:shiori/presentation/custom_build/widgets/team_character_row.dart';
-import 'package:shiori/presentation/custom_build/widgets/weapon_row.dart';
-import 'package:shiori/presentation/custom_builds/widgets/custom_build_card.dart';
-import 'package:shiori/presentation/shared/character_stack_image.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/presentation/custom_build/widgets/artifact_row.dart';
+import 'package:leyline/presentation/custom_build/widgets/team_character_row.dart';
+import 'package:leyline/presentation/custom_build/widgets/weapon_row.dart';
+import 'package:leyline/presentation/custom_builds/widgets/custom_build_card.dart';
+import 'package:leyline/presentation/shared/character_stack_image.dart';
 
 import '../extensions/widget_tester_extensions.dart';
 import '../views/views.dart';

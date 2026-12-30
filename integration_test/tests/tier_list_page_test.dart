@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/presentation/shared/images/character_icon_image.dart';
-import 'package:shiori/presentation/tierlist/widgets/tierlist_row.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/presentation/shared/images/character_icon_image.dart';
+import 'package:leyline/presentation/tierlist/widgets/tierlist_row.dart';
 
 import '../views/views.dart';
 

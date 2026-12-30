@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/presentation/artifacts/widgets/artifact_card.dart';
-import 'package:shiori/presentation/characters/widgets/character_card.dart';
-import 'package:shiori/presentation/custom_build/widgets/artifact_section.dart';
-import 'package:shiori/presentation/custom_build/widgets/character_section.dart';
-import 'package:shiori/presentation/custom_build/widgets/team_section.dart';
-import 'package:shiori/presentation/custom_build/widgets/weapon_section.dart';
-import 'package:shiori/presentation/shared/character_stack_image.dart';
-import 'package:shiori/presentation/weapons/widgets/weapon_card.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/presentation/artifacts/widgets/artifact_card.dart';
+import 'package:leyline/presentation/characters/widgets/character_card.dart';
+import 'package:leyline/presentation/custom_build/widgets/artifact_section.dart';
+import 'package:leyline/presentation/custom_build/widgets/character_section.dart';
+import 'package:leyline/presentation/custom_build/widgets/team_section.dart';
+import 'package:leyline/presentation/custom_build/widgets/weapon_section.dart';
+import 'package:leyline/presentation/shared/character_stack_image.dart';
+import 'package:leyline/presentation/weapons/widgets/weapon_card.dart';
 
 import '../extensions/widget_tester_extensions.dart';
 import 'views.dart';

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/presentation/characters/widgets/character_card.dart';
-import 'package:shiori/presentation/materials/widgets/material_card.dart';
-import 'package:shiori/presentation/shared/shiori_icons.dart';
-import 'package:shiori/presentation/weapons/widgets/weapon_card.dart';
+import 'package:leyline/presentation/characters/widgets/character_card.dart';
+import 'package:leyline/presentation/materials/widgets/material_card.dart';
+import 'package:leyline/presentation/shared/shiori_icons.dart';
+import 'package:leyline/presentation/weapons/widgets/weapon_card.dart';
 
 import '../views/views.dart';
 

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/presentation/notifications/widgets/forms/notification_circle_item.dart';
-import 'package:shiori/presentation/notifications/widgets/items/notification_list_tile.dart';
-import 'package:shiori/presentation/shared/images/circle_item_image.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/presentation/notifications/widgets/forms/notification_circle_item.dart';
+import 'package:leyline/presentation/notifications/widgets/items/notification_list_tile.dart';
+import 'package:leyline/presentation/shared/images/circle_item_image.dart';
 
 import 'views.dart';
 

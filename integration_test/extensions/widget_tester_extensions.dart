@@ -3,9 +3,9 @@ import 'dart:async';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/main.dart';
-import 'package:shiori/presentation/desktop_tablet_scaffold.dart';
-import 'package:shiori/presentation/mobile_scaffold.dart';
+import 'package:leyline/main.dart';
+import 'package:leyline/presentation/desktop_tablet_scaffold.dart';
+import 'package:leyline/presentation/mobile_scaffold.dart';
 
 extension PumpUntilFound on WidgetTester {
   bool get isUsingDesktopLayout {

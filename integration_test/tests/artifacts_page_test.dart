@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/presentation/artifacts/widgets/artifact_card.dart';
-import 'package:shiori/presentation/shared/details/detail_main_card.dart';
+import 'package:leyline/presentation/artifacts/widgets/artifact_card.dart';
+import 'package:leyline/presentation/shared/details/detail_main_card.dart';
 
 import '../extensions/widget_tester_extensions.dart';
 import '../views/views.dart';

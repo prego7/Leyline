@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/presentation/characters/widgets/character_card.dart';
-import 'package:shiori/presentation/shared/details/detail_main_card.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/presentation/characters/widgets/character_card.dart';
+import 'package:leyline/presentation/shared/details/detail_main_card.dart';
 
 import '../extensions/widget_tester_extensions.dart';
 import '../views/views.dart';

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/presentation/home/widgets/char_card_ascension_material.dart';
-import 'package:shiori/presentation/home/widgets/weapon_card_ascension_material.dart';
+import 'package:leyline/presentation/home/widgets/char_card_ascension_material.dart';
+import 'package:leyline/presentation/home/widgets/weapon_card_ascension_material.dart';
 
 import '../extensions/widget_tester_extensions.dart';
 import '../views/views.dart';

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/domain/services/settings_service.dart';
-import 'package:shiori/injection.dart';
-import 'package:shiori/presentation/shared/dialogs/confirm_dialog.dart';
+import 'package:leyline/domain/services/settings_service.dart';
+import 'package:leyline/injection.dart';
+import 'package:leyline/presentation/shared/dialogs/confirm_dialog.dart';
 
 import '../extensions/widget_tester_extensions.dart';
 import 'base_page.dart';

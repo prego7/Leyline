@@ -106,13 +106,16 @@ class MockFirebaseMessaging extends Mock with MockPlatformInterfaceMixin impleme
   }
 
   @override
-  Future<String> getToken({String? vapidKey}) {
+  Future<String?> getToken({String? serviceWorkerScriptPath, String? vapidKey}) {
     return super.noSuchMethod(
-          Invocation.method(#getToken, [], {#vapidKey: vapidKey}),
-          returnValue: Future<String>.value(''),
-          returnValueForMissingStub: Future<String>.value(''),
+          Invocation.method(#getToken, [], {
+            #serviceWorkerScriptPath: serviceWorkerScriptPath,
+            #vapidKey: vapidKey,
+          }),
+          returnValue: Future<String?>.value(''),
+          returnValueForMissingStub: Future<String?>.value(''),
         )
-        as Future<String>;
+        as Future<String?>;
   }
 
   @override

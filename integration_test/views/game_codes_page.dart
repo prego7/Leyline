@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:pull_to_refresh/pull_to_refresh.dart';
-import 'package:shiori/presentation/game_codes/widgets/game_code_list_item.dart';
+import 'package:leyline/presentation/game_codes/widgets/game_code_list_item.dart';
 
 import '../extensions/widget_tester_extensions.dart';
 import '../views/views.dart';
