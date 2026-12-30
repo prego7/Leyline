@@ -92,6 +92,20 @@ class DeviceInfoServiceImpl implements DeviceInfoService {
       _version = _versionWithBuildNumber = _appName = _packageName = na;
       _setDefaultDeviceInfoProps(na, na);
     }
+
+    _ensureValidVersion();
+  }
+
+  /// Гарантирует, что `_version` — корректная семантическая версия x.y.z.
+  /// Нужно для десктопных платформ, где PackageInfo может вернуть пустую/N/A.
+  void _ensureValidVersion() {
+    final semver = RegExp(r'^\d+\.\d+\.\d+');
+    if (_version.isNullEmptyOrWhitespace || !semver.hasMatch(_version)) {
+      _version = appDefaultVersion;
+      final buildNumber = _buildNumber.isNullEmptyOrWhitespace ? appDefaultBuildNumber : _buildNumber;
+      _versionWithBuildNumber = '$_version+$buildNumber';
+      _appInfo.putIfAbsent('version', () => _version);
+    }
   }
 
   Future<void> _initForWindows() async {

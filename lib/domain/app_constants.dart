@@ -3,6 +3,10 @@ import 'package:leyline/domain/enums/enums.dart';
 import 'package:leyline/domain/models/models.dart';
 
 const na = 'N/A';
+// Версия приложения по умолчанию. На десктопных платформах (Linux/Windows)
+// PackageInfo может не отдать корректную версию — используем эту как фолбэк.
+const appDefaultVersion = '1.8.18';
+const appDefaultBuildNumber = '205';
 const githubPage = 'https://github.com/Wolfteam/Shiori';
 const imageFileExtension = '.webp';
 const backupFileExtension = '.bk';

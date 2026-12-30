@@ -16,10 +16,17 @@ class _AppAgentClient extends http.BaseClient {
 
   _AppAgentClient() {
     final sc = SecurityContext.defaultContext;
-    final publicKeyBytes = utf8.encode(utf8.decode(base64.decode(Env.publicKey)));
-    final privateKeyBytes = utf8.encode(utf8.decode(base64.decode(Env.privateKey)));
-    sc.useCertificateChainBytes(publicKeyBytes);
-    sc.usePrivateKeyBytes(privateKeyBytes);
+    // Leyline: сертификаты клиента/секреты опциональны. В dev/offline-режиме
+    // их может не быть — не роняем старт приложения (см. README оригинала:
+    // в dev эти строки приходилось комментировать).
+    try {
+      final publicKeyBytes = utf8.encode(utf8.decode(base64.decode(Env.publicKey)));
+      final privateKeyBytes = utf8.encode(utf8.decode(base64.decode(Env.privateKey)));
+      sc.useCertificateChainBytes(publicKeyBytes);
+      sc.usePrivateKeyBytes(privateKeyBytes);
+    } catch (_) {
+      // no op: без ключей работаем без клиентского сертификата
+    }
     try {
       //https://github.com/dart-lang/http/issues/627
       //The LetsEncrypt Intermediate CA R3 + ISRG Root CA X1

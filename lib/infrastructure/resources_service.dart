@@ -45,8 +45,53 @@ class ResourceServiceImpl implements ResourceService {
     final dir = await getApplicationSupportDirectory();
 
     _tempPath = join(dir.path, _tempDirName);
-    _assetsPath = join(dir.path, _tempAssetsDirName);
+    // Leyline: оффлайн-режим первого запуска. Если рядом с приложением (или
+    // через переменную окружения LEYLINE_DATASET_DIR) найден датасет —
+    // используем его напрямую как источник ресурсов и помечаем ресурсы
+    // установленными, чтобы приложение работало без ресурс-сервера.
+    final String? offlinePath = await _resolveOfflineDatasetDir();
+    _assetsPath = offlinePath ?? join(dir.path, _tempAssetsDirName);
     await _deleteDirectoryIfExists(_tempPath);
+
+    if (offlinePath != null) {
+      await _markOfflineResourcesReady();
+      // ignore: avoid_print
+      debugPrint('[Leyline] Offline dataset enabled: $_assetsPath');
+      try {
+        final markerDir = await getApplicationSupportDirectory();
+        await File(join(markerDir.path, 'leyline_offline.marker'))
+            .writeAsString('offline ok: $_assetsPath');
+      } catch (_) {
+        // no op
+      }
+    }
+  }
+
+  /// Ищет локальный датасет: 1) переменная окружения LEYLINE_DATASET_DIR,
+  /// 2) папка dataset/ рядом с исполняемым файлом, 3) dataset/ в рабочем каталоге.
+  Future<String?> _resolveOfflineDatasetDir() async {
+    final candidates = <String>[
+      Platform.environment['LEYLINE_DATASET_DIR']?.trim() ?? '',
+      join(File(Platform.resolvedExecutable).parent.path, 'dataset'),
+      join(Directory.current.path, 'dataset'),
+    ];
+    for (final candidate in candidates) {
+      if (candidate.isNotEmpty && await File(join(candidate, 'db', 'artifacts.json')).exists()) {
+        return candidate;
+      }
+    }
+    return null;
+  }
+
+  /// Помечает ресурсы как установленные, чтобы `checkForUpdates` не требовал
+  /// сеть/загрузку (см. `_canCheckForUpdates` в этом же файле).
+  Future<void> _markOfflineResourcesReady() async {
+    if (_settingsService.resourceVersion < Env.minResourceVersion) {
+      _settingsService.resourceVersion = Env.minResourceVersion;
+    }
+    if (_settingsService.lastResourcesCheckedDate == null) {
+      _settingsService.lastResourcesCheckedDate = DateTime.now();
+    }
   }
 
   @visibleForTesting
