@@ -45,7 +45,7 @@ for name in zf.namelist():
 # обязательные в текущих моделях, которых в старом датасете нет.
 
 # banner history: модель требует imageFilename
-p = "db/banners_history.json"
+p = "dataset/db/banners_history.json"
 d = json.load(open(p, encoding="utf-8-sig"))
 for b in d.get("banners", []):
     if "imageFilename" not in b:
@@ -53,7 +53,7 @@ for b in d.get("banners", []):
 json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False)
 
 # characters: модель требует iconImage
-p = "db/characters.json"
+p = "dataset/db/characters.json"
 d = json.load(open(p, encoding="utf-8-sig"))
 for ch in d.get("characters", []):
     if "iconImage" not in ch:

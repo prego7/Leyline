@@ -154,3 +154,6 @@ app.*.symbols
 
 # JetBrains Junie
 .junie/
+
+# Оффлайн-датасет не храним в git (создаётся scripts/fetch_dataset.sh)
+dataset/
