@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/notifications/widgets/forms/notification_circle_item.dart';
-import 'package:shiori/presentation/notifications/widgets/forms/notification_dropdown_type.dart';
-import 'package:shiori/presentation/notifications/widgets/forms/notification_note.dart';
-import 'package:shiori/presentation/notifications/widgets/forms/notification_switch.dart';
-import 'package:shiori/presentation/notifications/widgets/forms/notification_title_body.dart';
-import 'package:shiori/presentation/shared/dialogs/number_picker_dialog.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/notifications/widgets/forms/notification_circle_item.dart';
+import 'package:leyline/presentation/notifications/widgets/forms/notification_dropdown_type.dart';
+import 'package:leyline/presentation/notifications/widgets/forms/notification_note.dart';
+import 'package:leyline/presentation/notifications/widgets/forms/notification_switch.dart';
+import 'package:leyline/presentation/notifications/widgets/forms/notification_title_body.dart';
+import 'package:leyline/presentation/shared/dialogs/number_picker_dialog.dart';
 
 class NotificationResinForm extends StatelessWidget {
   final String title;

@@ -1,7 +1,7 @@
 import 'package:hive_ce/hive.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/entities.dart';
-import 'package:shiori/domain/models/entities/base_entity.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/entities.dart';
+import 'package:leyline/domain/models/entities/base_entity.dart';
 
 part 'notification_realm_currency.g.dart';
 

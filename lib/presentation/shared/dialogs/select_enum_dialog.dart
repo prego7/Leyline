@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/extensions/media_query_extensions.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/extensions/media_query_extensions.dart';
 
 typedef LeadingIcon<TEnum> = Widget Function(TEnum value, int index);
 typedef TextResolver<TEnum> = String Function(TEnum value);

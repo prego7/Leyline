@@ -1,14 +1,14 @@
 import 'package:darq/darq.dart';
 import 'package:hive_ce_flutter/hive_flutter.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/check.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/errors.dart';
-import 'package:shiori/domain/models/entities.dart';
-import 'package:shiori/domain/models/entities/base_entity.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/genshin_service.dart';
-import 'package:shiori/domain/services/persistence/notifications_data_service.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/check.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/errors.dart';
+import 'package:leyline/domain/models/entities.dart';
+import 'package:leyline/domain/models/entities/base_entity.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/genshin_service.dart';
+import 'package:leyline/domain/services/persistence/notifications_data_service.dart';
 
 class NotificationsDataServiceImpl implements NotificationsDataService {
   final GenshinService _genshinService;

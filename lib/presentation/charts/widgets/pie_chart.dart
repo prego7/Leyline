@@ -1,6 +1,6 @@
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/models/models.dart';
+import 'package:leyline/domain/models/models.dart';
 
 typedef OnSectionTap = void Function(ChartTopItemModel);
 

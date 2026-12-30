@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_slidable/flutter_slidable.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/duration_extensions.dart';
-import 'package:shiori/domain/models/models.dart' as models;
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/injection.dart';
-import 'package:shiori/presentation/notifications/widgets/add_edit_notification_bottom_sheet.dart';
-import 'package:shiori/presentation/shared/dialogs/confirm_dialog.dart';
-import 'package:shiori/presentation/shared/dialogs/number_picker_dialog.dart';
-import 'package:shiori/presentation/shared/images/circle_item_image.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/shared/utils/modal_bottom_sheet_utils.dart';
-import 'package:shiori/presentation/shared/utils/size_utils.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/duration_extensions.dart';
+import 'package:leyline/domain/models/models.dart' as models;
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/injection.dart';
+import 'package:leyline/presentation/notifications/widgets/add_edit_notification_bottom_sheet.dart';
+import 'package:leyline/presentation/shared/dialogs/confirm_dialog.dart';
+import 'package:leyline/presentation/shared/dialogs/number_picker_dialog.dart';
+import 'package:leyline/presentation/shared/images/circle_item_image.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/utils/modal_bottom_sheet_utils.dart';
+import 'package:leyline/presentation/shared/utils/size_utils.dart';
 
 class NotificationListTitle extends StatelessWidget {
   final int itemKey;

@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/loading.dart';
-import 'package:shiori/presentation/today_materials/today_materials_page.dart';
-import 'package:shiori/presentation/today_materials/widgets/sliver_character_ascension_materials.dart';
-import 'package:shiori/presentation/today_materials/widgets/sliver_weapon_ascension_materials.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/loading.dart';
+import 'package:leyline/presentation/today_materials/today_materials_page.dart';
+import 'package:leyline/presentation/today_materials/widgets/sliver_character_ascension_materials.dart';
+import 'package:leyline/presentation/today_materials/widgets/sliver_weapon_ascension_materials.dart';
 
 class SliverTodayAscensionMaterials extends StatelessWidget {
   @override

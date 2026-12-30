@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/generated/l10n.dart';
+import 'package:leyline/generated/l10n.dart';
 
 class RowColumnItemOr extends StatelessWidget {
   final Widget widget;

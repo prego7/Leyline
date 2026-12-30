@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/details/detail_section.dart';
-import 'package:shiori/presentation/shared/images/square_item_image_with_name.dart';
-import 'package:shiori/presentation/shared/utils/size_utils.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/details/detail_section.dart';
+import 'package:leyline/presentation/shared/images/square_item_image_with_name.dart';
+import 'package:leyline/presentation/shared/utils/size_utils.dart';
 
 typedef OnTap = void Function(String key);
 

@@ -1,11 +1,11 @@
 import 'package:bloc/bloc.dart';
 import 'package:bloc_concurrency/bloc_concurrency.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/services/device_info_service.dart';
-import 'package:shiori/domain/services/resources_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
-import 'package:shiori/domain/services/telemetry_service.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/services/device_info_service.dart';
+import 'package:leyline/domain/services/resources_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
+import 'package:leyline/domain/services/telemetry_service.dart';
 
 part 'check_for_resource_updates_bloc.freezed.dart';
 part 'check_for_resource_updates_event.dart';

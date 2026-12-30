@@ -1,7 +1,7 @@
-import 'package:shiori/domain/services/api_service.dart';
-import 'package:shiori/domain/services/changelog_provider.dart';
-import 'package:shiori/domain/services/logging_service.dart';
-import 'package:shiori/domain/services/network_service.dart';
+import 'package:leyline/domain/services/api_service.dart';
+import 'package:leyline/domain/services/changelog_provider.dart';
+import 'package:leyline/domain/services/logging_service.dart';
+import 'package:leyline/domain/services/network_service.dart';
 
 const _defaultChangelog = '''
 ### Changelog

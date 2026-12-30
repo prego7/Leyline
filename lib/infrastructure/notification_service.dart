@@ -8,13 +8,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:flutter_timezone/flutter_timezone.dart';
 import 'package:permission_handler/permission_handler.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/services/logging_service.dart';
-import 'package:shiori/domain/services/notification_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
-import 'package:shiori/firebase_options.dart';
-import 'package:shiori/injection.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/services/logging_service.dart';
+import 'package:leyline/domain/services/notification_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
+import 'package:leyline/firebase_options.dart';
+import 'package:leyline/injection.dart';
 import 'package:timezone/data/latest_all.dart' as tz;
 import 'package:timezone/timezone.dart' as tz;
 
@@ -110,6 +110,9 @@ class NotificationServiceImpl implements NotificationService {
   @override
   Future<List<StreamSubscription>> initPushNotifications() async {
     final List<StreamSubscription> subscriptions = [];
+    if (!isPlatformSupported) {
+      return subscriptions;
+    }
     final fcm = FirebaseMessaging.instance;
     if (!await fcm.isSupported()) {
       return subscriptions;

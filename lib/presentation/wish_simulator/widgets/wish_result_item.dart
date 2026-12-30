@@ -2,13 +2,13 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:responsive_builder/responsive_builder.dart';
-import 'package:shiori/domain/assets.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/weapon_type_extensions.dart';
-import 'package:shiori/presentation/character/character_page.dart';
-import 'package:shiori/presentation/shared/extensions/element_type_extensions.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/weapon/weapon_page.dart';
+import 'package:leyline/domain/assets.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/weapon_type_extensions.dart';
+import 'package:leyline/presentation/character/character_page.dart';
+import 'package:leyline/presentation/shared/extensions/element_type_extensions.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/weapon/weapon_page.dart';
 
 class WishResultItem extends StatefulWidget {
   final String itemKey;

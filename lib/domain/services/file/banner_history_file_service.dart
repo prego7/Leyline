@@ -1,6 +1,6 @@
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/file/base_file_service.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/file/base_file_service.dart';
 
 abstract class BannerHistoryFileService extends BaseFileService {
   List<double> getBannerHistoryVersions(SortDirectionType type);

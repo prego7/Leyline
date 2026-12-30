@@ -1,5 +1,5 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/enums/enums.dart';
+import 'package:leyline/domain/enums/enums.dart';
 
 part 'custom_build_team_character_model.freezed.dart';
 

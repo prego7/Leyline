@@ -1,5 +1,5 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/enums/enums.dart';
+import 'package:leyline/domain/enums/enums.dart';
 
 part 'monster_card_model.freezed.dart';
 

@@ -1,4 +1,4 @@
-import 'package:shiori/domain/enums/enums.dart';
+import 'package:leyline/domain/enums/enums.dart';
 
 abstract class SortableGroupedMaterial {
   MaterialType get type;

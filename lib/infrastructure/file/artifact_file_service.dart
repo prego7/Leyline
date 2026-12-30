@@ -1,10 +1,10 @@
 import 'package:collection/collection.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/file/artifact_file_service.dart';
-import 'package:shiori/domain/services/file/translation_file_service.dart';
-import 'package:shiori/domain/services/resources_service.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/file/artifact_file_service.dart';
+import 'package:leyline/domain/services/file/translation_file_service.dart';
+import 'package:leyline/domain/services/resources_service.dart';
 
 class ArtifactFileServiceImpl extends ArtifactFileService {
   final ResourceService _resourceService;

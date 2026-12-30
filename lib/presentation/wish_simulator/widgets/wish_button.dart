@@ -1,10 +1,10 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/assets.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/shared/transform_tap_scale.dart';
+import 'package:leyline/domain/assets.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/transform_tap_scale.dart';
 
 typedef WishButtonTap = void Function(int);
 

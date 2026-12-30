@@ -1,7 +1,7 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:path/path.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
 
 part 'backup_model.freezed.dart';
 part 'backup_model.g.dart';

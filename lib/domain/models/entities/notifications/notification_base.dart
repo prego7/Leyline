@@ -1,4 +1,4 @@
-import 'package:shiori/domain/models/entities/base_entity.dart';
+import 'package:leyline/domain/models/entities/base_entity.dart';
 
 abstract class NotificationBase extends BaseEntity {
   int get type;

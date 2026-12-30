@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
 
 class ArtifactStats extends StatelessWidget {
   final List<ArtifactCardBonusModel> bonus;

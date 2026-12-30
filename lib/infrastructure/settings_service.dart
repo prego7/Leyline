@@ -1,12 +1,12 @@
 import 'package:collection/collection.dart' show IterableExtension;
 import 'package:devicelocale/devicelocale.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/logging_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/logging_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
 
 class SettingsServiceImpl extends SettingsService {
   final _appThemeKey = 'AppTheme';

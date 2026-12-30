@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/utils/format_utils.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/injection.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/utils/format_utils.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/injection.dart';
 
 class CheckForResourceUpdatesDialog extends StatelessWidget {
   const CheckForResourceUpdatesDialog({super.key});

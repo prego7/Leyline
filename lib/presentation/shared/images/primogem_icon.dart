@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/assets.dart';
+import 'package:leyline/domain/assets.dart';
 
 class PrimoGemIcon extends StatelessWidget {
   final double size;

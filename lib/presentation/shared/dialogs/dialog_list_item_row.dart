@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/presentation/shared/images/character_icon_image.dart';
-import 'package:shiori/presentation/shared/images/weapon_icon_image.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/presentation/shared/images/character_icon_image.dart';
+import 'package:leyline/presentation/shared/images/weapon_icon_image.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 typedef RowEndWidget = Widget Function(String);
 

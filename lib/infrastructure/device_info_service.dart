@@ -2,10 +2,10 @@ import 'dart:io';
 
 import 'package:device_info_plus/device_info_plus.dart';
 import 'package:package_info_plus/package_info_plus.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/services/device_info_service.dart';
-import 'package:shiori/infrastructure/app_infra_constants.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/services/device_info_service.dart';
+import 'package:leyline/infrastructure/app_infra_constants.dart';
 import 'package:store_checker/store_checker.dart';
 import 'package:version_tracker/version_tracker.dart';
 

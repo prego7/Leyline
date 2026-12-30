@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/images/circle_item_image.dart';
-import 'package:shiori/presentation/shared/utils/toast_utils.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/images/circle_item_image.dart';
+import 'package:leyline/presentation/shared/utils/toast_utils.dart';
 
 class MonsterIconImage extends StatelessWidget {
   final String itemKey;

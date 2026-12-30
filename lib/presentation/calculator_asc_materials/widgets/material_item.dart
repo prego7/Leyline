@@ -2,14 +2,14 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/enums/enums.dart' as app;
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/utils/currency_utils.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/calculator_asc_materials/widgets/change_material_quantity_dialog.dart';
-import 'package:shiori/presentation/material/material_page.dart' as mp;
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/enums/enums.dart' as app;
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/utils/currency_utils.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/calculator_asc_materials/widgets/change_material_quantity_dialog.dart';
+import 'package:leyline/presentation/material/material_page.dart' as mp;
+import 'package:leyline/presentation/shared/styles.dart';
 
 enum _DialogOptionType {
   updateQuantity,

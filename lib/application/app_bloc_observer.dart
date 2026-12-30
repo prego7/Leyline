@@ -1,5 +1,5 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/domain/services/logging_service.dart';
+import 'package:leyline/domain/services/logging_service.dart';
 
 class AppBlocObserver extends BlocObserver {
   final LoggingService _logger;

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/home/widgets/card_description.dart';
-import 'package:shiori/presentation/home/widgets/card_item.dart';
-import 'package:shiori/presentation/settings/settings_page.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/home/widgets/card_description.dart';
+import 'package:leyline/presentation/home/widgets/card_item.dart';
+import 'package:leyline/presentation/settings/settings_page.dart';
 
 class SettingsCard extends StatelessWidget {
   final bool iconToTheLeft;

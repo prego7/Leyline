@@ -3,10 +3,10 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 import 'package:responsive_builder/responsive_builder.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/loading.dart';
-import 'package:shiori/presentation/shared/nothing_found_column.dart';
-import 'package:shiori/presentation/shared/page_message.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/loading.dart';
+import 'package:leyline/presentation/shared/nothing_found_column.dart';
+import 'package:leyline/presentation/shared/page_message.dart';
 
 class AppWebView extends StatelessWidget {
   final String url;

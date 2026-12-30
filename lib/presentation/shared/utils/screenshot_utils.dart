@@ -5,10 +5,10 @@ import 'package:image_gallery_saver_plus/image_gallery_saver_plus.dart';
 import 'package:open_file/open_file.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:screenshot/screenshot.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/utils/permission_utils.dart';
-import 'package:shiori/presentation/shared/utils/toast_utils.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/utils/permission_utils.dart';
+import 'package:leyline/presentation/shared/utils/toast_utils.dart';
 
 typedef OnError = void Function(Object ex, StackTrace trace);
 

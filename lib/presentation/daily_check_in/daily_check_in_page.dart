@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/injection.dart';
-import 'package:shiori/presentation/shared/app_webview.dart';
-import 'package:shiori/presentation/shared/dialogs/info_dialog.dart';
-import 'package:shiori/presentation/shared/loading.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/injection.dart';
+import 'package:leyline/presentation/shared/app_webview.dart';
+import 'package:leyline/presentation/shared/dialogs/info_dialog.dart';
+import 'package:leyline/presentation/shared/loading.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 const _script = '''

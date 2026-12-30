@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:internet_connection_checker_plus/internet_connection_checker_plus.dart';
-import 'package:shiori/domain/services/network_service.dart';
+import 'package:leyline/domain/services/network_service.dart';
 
 const Duration _timeout = Duration(seconds: 5);
 final List<InternetCheckOption> _address = [

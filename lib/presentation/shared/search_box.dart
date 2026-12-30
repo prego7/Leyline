@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:responsive_builder/responsive_builder.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/shiori_icons.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/shiori_icons.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 typedef SearchChanged = void Function(String val);
 

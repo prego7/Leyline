@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/extensions/media_query_extensions.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/extensions/media_query_extensions.dart';
 
 class ClearAllDialog extends StatefulWidget {
   const ClearAllDialog({super.key});

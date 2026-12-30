@@ -2,10 +2,10 @@ import 'package:bloc_concurrency/bloc_concurrency.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:intl/intl.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/data_service.dart';
-import 'package:shiori/domain/services/genshin_service.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/data_service.dart';
+import 'package:leyline/domain/services/genshin_service.dart';
 
 part 'wish_simulator_pull_history_bloc.freezed.dart';
 part 'wish_simulator_pull_history_event.dart';

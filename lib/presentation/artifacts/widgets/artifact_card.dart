@@ -1,14 +1,14 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/presentation/artifact/artifact_page.dart';
-import 'package:shiori/presentation/shared/custom_divider.dart';
-import 'package:shiori/presentation/shared/extensions/rarity_extensions.dart';
-import 'package:shiori/presentation/shared/gradient_card.dart';
-import 'package:shiori/presentation/shared/images/rarity.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/presentation/artifact/artifact_page.dart';
+import 'package:leyline/presentation/shared/custom_divider.dart';
+import 'package:leyline/presentation/shared/extensions/rarity_extensions.dart';
+import 'package:leyline/presentation/shared/gradient_card.dart';
+import 'package:leyline/presentation/shared/images/rarity.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 import 'package:transparent_image/transparent_image.dart';
 
 class ArtifactCard extends StatelessWidget {

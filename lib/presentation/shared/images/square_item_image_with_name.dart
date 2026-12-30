@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/presentation/shared/images/square_item_image.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/images/square_item_image.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 class SquareItemImageWithName extends StatelessWidget {
   final String itemKey;

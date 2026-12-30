@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:responsive_builder/responsive_builder.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/artifacts/widgets/artifact_card.dart';
-import 'package:shiori/presentation/custom_build/custom_build_page.dart';
-import 'package:shiori/presentation/shared/character_stack_image.dart';
-import 'package:shiori/presentation/shared/dialogs/confirm_dialog.dart';
-import 'package:shiori/presentation/shared/extensions/element_type_extensions.dart';
-import 'package:shiori/presentation/shared/extensions/i18n_extensions.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/weapons/widgets/weapon_card.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/artifacts/widgets/artifact_card.dart';
+import 'package:leyline/presentation/custom_build/custom_build_page.dart';
+import 'package:leyline/presentation/shared/character_stack_image.dart';
+import 'package:leyline/presentation/shared/dialogs/confirm_dialog.dart';
+import 'package:leyline/presentation/shared/extensions/element_type_extensions.dart';
+import 'package:leyline/presentation/shared/extensions/i18n_extensions.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/weapons/widgets/weapon_card.dart';
 
 class CustomBuildCard extends StatelessWidget {
   final CustomBuildModel item;

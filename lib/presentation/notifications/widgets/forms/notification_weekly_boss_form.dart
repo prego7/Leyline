@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/presentation/notifications/widgets/forms/notification_circle_item.dart';
-import 'package:shiori/presentation/notifications/widgets/forms/notification_dropdown_type.dart';
-import 'package:shiori/presentation/notifications/widgets/forms/notification_note.dart';
-import 'package:shiori/presentation/notifications/widgets/forms/notification_switch.dart';
-import 'package:shiori/presentation/notifications/widgets/forms/notification_title_body.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/presentation/notifications/widgets/forms/notification_circle_item.dart';
+import 'package:leyline/presentation/notifications/widgets/forms/notification_dropdown_type.dart';
+import 'package:leyline/presentation/notifications/widgets/forms/notification_note.dart';
+import 'package:leyline/presentation/notifications/widgets/forms/notification_switch.dart';
+import 'package:leyline/presentation/notifications/widgets/forms/notification_title_body.dart';
 
 const _type = AppNotificationType.weeklyBoss;
 

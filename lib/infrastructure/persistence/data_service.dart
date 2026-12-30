@@ -2,27 +2,27 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:hive_ce_flutter/hive_flutter.dart';
-import 'package:shiori/domain/models/entities.dart';
-import 'package:shiori/domain/services/calculator_asc_materials_service.dart';
-import 'package:shiori/domain/services/data_service.dart';
-import 'package:shiori/domain/services/genshin_service.dart';
-import 'package:shiori/domain/services/persistence/calculator_asc_materials_data_service.dart';
-import 'package:shiori/domain/services/persistence/custom_builds_data_service.dart';
-import 'package:shiori/domain/services/persistence/game_codes_data_service.dart';
-import 'package:shiori/domain/services/persistence/inventory_data_service.dart';
-import 'package:shiori/domain/services/persistence/notifications_data_service.dart';
-import 'package:shiori/domain/services/persistence/telemetry_data_service.dart';
-import 'package:shiori/domain/services/persistence/tier_list_data_service.dart';
-import 'package:shiori/domain/services/persistence/wish_simulator_data_service.dart';
-import 'package:shiori/domain/services/resources_service.dart';
-import 'package:shiori/infrastructure/persistence/calculator_asc_materials_data_service.dart';
-import 'package:shiori/infrastructure/persistence/custom_builds_data_service.dart';
-import 'package:shiori/infrastructure/persistence/game_codes_data_service.dart';
-import 'package:shiori/infrastructure/persistence/inventory_data_service.dart';
-import 'package:shiori/infrastructure/persistence/notifications_data_service.dart';
-import 'package:shiori/infrastructure/persistence/telemetry_data_service.dart';
-import 'package:shiori/infrastructure/persistence/tier_list_data_service.dart';
-import 'package:shiori/infrastructure/persistence/wish_simulator_data_service.dart';
+import 'package:leyline/domain/models/entities.dart';
+import 'package:leyline/domain/services/calculator_asc_materials_service.dart';
+import 'package:leyline/domain/services/data_service.dart';
+import 'package:leyline/domain/services/genshin_service.dart';
+import 'package:leyline/domain/services/persistence/calculator_asc_materials_data_service.dart';
+import 'package:leyline/domain/services/persistence/custom_builds_data_service.dart';
+import 'package:leyline/domain/services/persistence/game_codes_data_service.dart';
+import 'package:leyline/domain/services/persistence/inventory_data_service.dart';
+import 'package:leyline/domain/services/persistence/notifications_data_service.dart';
+import 'package:leyline/domain/services/persistence/telemetry_data_service.dart';
+import 'package:leyline/domain/services/persistence/tier_list_data_service.dart';
+import 'package:leyline/domain/services/persistence/wish_simulator_data_service.dart';
+import 'package:leyline/domain/services/resources_service.dart';
+import 'package:leyline/infrastructure/persistence/calculator_asc_materials_data_service.dart';
+import 'package:leyline/infrastructure/persistence/custom_builds_data_service.dart';
+import 'package:leyline/infrastructure/persistence/game_codes_data_service.dart';
+import 'package:leyline/infrastructure/persistence/inventory_data_service.dart';
+import 'package:leyline/infrastructure/persistence/notifications_data_service.dart';
+import 'package:leyline/infrastructure/persistence/telemetry_data_service.dart';
+import 'package:leyline/infrastructure/persistence/tier_list_data_service.dart';
+import 'package:leyline/infrastructure/persistence/wish_simulator_data_service.dart';
 import 'package:synchronized/synchronized.dart';
 
 class DataServiceImpl implements DataService {
@@ -98,7 +98,7 @@ class DataServiceImpl implements DataService {
   }
 
   @override
-  Future<void> init({String dir = 'shiori_data'}) async {
+  Future<void> init({String dir = 'leyline_data'}) async {
     await _dbLock.synchronized(() async {
       await Hive.initFlutter(dir);
       await _init();

@@ -4,12 +4,12 @@ import 'dart:io';
 
 import 'package:http/http.dart' as http;
 import 'package:http/io_client.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/models/dtos.dart';
-import 'package:shiori/domain/services/api_service.dart';
-import 'package:shiori/domain/services/logging_service.dart';
-import 'package:shiori/env.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/models/dtos.dart';
+import 'package:leyline/domain/services/api_service.dart';
+import 'package:leyline/domain/services/logging_service.dart';
+import 'package:leyline/env.dart';
 
 class _AppAgentClient extends http.BaseClient {
   late final IOClient _inner;

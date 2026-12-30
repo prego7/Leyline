@@ -1,4 +1,4 @@
-import 'package:shiori/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
 
 class Check {
   static void notNull(dynamic val, String parameterName) {

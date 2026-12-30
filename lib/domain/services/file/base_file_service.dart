@@ -1,8 +1,8 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:shiori/domain/services/file/file_infrastructure.dart';
-import 'package:shiori/domain/services/resources_service.dart';
+import 'package:leyline/domain/services/file/file_infrastructure.dart';
+import 'package:leyline/domain/services/resources_service.dart';
 
 abstract class BaseFileService {
   ResourceService get resources;

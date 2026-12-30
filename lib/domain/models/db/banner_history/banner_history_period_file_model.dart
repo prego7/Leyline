@@ -1,5 +1,5 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/enums/enums.dart';
+import 'package:leyline/domain/enums/enums.dart';
 
 part 'banner_history_period_file_model.freezed.dart';
 part 'banner_history_period_file_model.g.dart';

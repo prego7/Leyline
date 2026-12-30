@@ -1,4 +1,4 @@
-import 'package:shiori/domain/models/dtos.dart';
+import 'package:leyline/domain/models/dtos.dart';
 
 typedef ProgressChanged = void Function(double, int);
 

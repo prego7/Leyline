@@ -29,7 +29,7 @@ val keystoreProperties = Properties().apply {
 }
 
 android {
-    namespace = "com.miraisoft.shiori"
+    namespace = "com.leyline"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -64,7 +64,7 @@ android {
 
     defaultConfig {
         multiDexEnabled = true
-        applicationId = "com.miraisoft.shiori"
+        applicationId = "com.leyline"
         // You can update the following values to match your application needs.
         // For more information, see: https://docs.flutter.dev/deployment/android#reviewing-the-gradle-build-configuration.
         minSdk = flutter.minSdkVersion

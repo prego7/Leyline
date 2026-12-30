@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/presentation/home/widgets/char_card_ascension_material.dart';
-import 'package:shiori/presentation/shared/nothing_found.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/presentation/home/widgets/char_card_ascension_material.dart';
+import 'package:leyline/presentation/shared/nothing_found.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 class SliverCharacterAscensionMaterials extends StatelessWidget {
   final List<TodayCharAscensionMaterialsModel> charAscMaterials;

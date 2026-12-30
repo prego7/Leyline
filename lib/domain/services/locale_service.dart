@@ -1,5 +1,5 @@
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
 
 abstract class LocaleService {
   LanguageModel getLocaleWithoutLang();

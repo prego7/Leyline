@@ -1,11 +1,11 @@
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/presentation/shared/dialogs/banner_version_history_dialog.dart';
-import 'package:shiori/presentation/shared/dialogs/item_release_history_dialog.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/wish_banner_history/widgets/grouped_banner_card.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/presentation/shared/dialogs/banner_version_history_dialog.dart';
+import 'package:leyline/presentation/shared/dialogs/item_release_history_dialog.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/wish_banner_history/widgets/grouped_banner_card.dart';
 
 class GroupedBannerPeriod extends StatelessWidget {
   final WishBannerHistoryGroupedPeriodModel group;

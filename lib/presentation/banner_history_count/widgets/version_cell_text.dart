@@ -1,8 +1,8 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/generated/l10n.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/generated/l10n.dart';
 
 class VersionsCellText extends StatelessWidget {
   final BannerHistoryItemType type;

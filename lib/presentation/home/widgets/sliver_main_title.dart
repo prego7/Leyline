@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/presentation/home/widgets/main_title.dart';
+import 'package:leyline/presentation/home/widgets/main_title.dart';
 
 class SliverMainTitle extends StatelessWidget {
   final String title;

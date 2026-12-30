@@ -1,8 +1,8 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:shiori/presentation/shared/images/rarity.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/images/rarity.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 import 'package:transparent_image/transparent_image.dart';
 
 class CharacterStackImage extends StatelessWidget {

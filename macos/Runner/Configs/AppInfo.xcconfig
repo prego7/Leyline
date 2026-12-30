@@ -5,10 +5,10 @@
 // 'flutter create' template.
 
 // The application's name. By default this is also the title of the Flutter window.
-PRODUCT_NAME = Shiori
+PRODUCT_NAME = Leyline
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = com.miraisoft.shiori
+PRODUCT_BUNDLE_IDENTIFIER = com.leyline
 
 // The copyright displayed in application information
-PRODUCT_COPYRIGHT = Copyright © 2022 com.miraisoft. All rights reserved.
+PRODUCT_COPYRIGHT = Copyright © 2026 Leyline Project. All rights reserved.

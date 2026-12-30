@@ -4,10 +4,10 @@ import 'package:bloc/bloc.dart';
 import 'package:bloc_concurrency/bloc_concurrency.dart';
 import 'package:darq/darq.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/genshin_service.dart';
-import 'package:shiori/domain/services/locale_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/genshin_service.dart';
+import 'package:leyline/domain/services/locale_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
 
 part 'home_bloc.freezed.dart';
 part 'home_event.dart';

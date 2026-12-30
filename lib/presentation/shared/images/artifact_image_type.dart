@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/assets.dart';
-import 'package:shiori/domain/enums/enums.dart';
+import 'package:leyline/domain/assets.dart';
+import 'package:leyline/domain/enums/enums.dart';
 
 class ArtifactImageType extends StatelessWidget {
   final int index;

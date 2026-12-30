@@ -1,5 +1,5 @@
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/enums/enums.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/enums/enums.dart';
 
 class Assets {
   static String elementsBasePath = 'assets/elements';

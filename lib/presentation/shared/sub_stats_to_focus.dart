@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/extensions/i18n_extensions.dart';
-import 'package:shiori/presentation/shared/item_priority.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/extensions/i18n_extensions.dart';
+import 'package:leyline/presentation/shared/item_priority.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 class SubStatToFocus extends StatelessWidget {
   final List<StatType> subStatsToFocus;

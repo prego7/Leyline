@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/assets.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/presentation/shared/extensions/element_type_extensions.dart';
+import 'package:leyline/domain/assets.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/presentation/shared/extensions/element_type_extensions.dart';
 
 enum ElementImageColorType {
   white,

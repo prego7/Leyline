@@ -1,15 +1,15 @@
 import 'package:darq/darq.dart';
 import 'package:flutter/material.dart';
 import 'package:grouped_list/grouped_list.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/material/material_page.dart' as mp;
-import 'package:shiori/presentation/shared/details/detail_horizontal_list.dart';
-import 'package:shiori/presentation/shared/dialogs/item_common_with_name_dialog.dart';
-import 'package:shiori/presentation/shared/extensions/media_query_extensions.dart';
-import 'package:shiori/presentation/shared/images/square_item_image.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/shared/utils/size_utils.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/material/material_page.dart' as mp;
+import 'package:leyline/presentation/shared/details/detail_horizontal_list.dart';
+import 'package:leyline/presentation/shared/dialogs/item_common_with_name_dialog.dart';
+import 'package:leyline/presentation/shared/extensions/media_query_extensions.dart';
+import 'package:leyline/presentation/shared/images/square_item_image.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/utils/size_utils.dart';
 
 class MaterialsData {
   final int level;

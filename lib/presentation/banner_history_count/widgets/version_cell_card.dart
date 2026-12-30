@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/presentation/shared/dialogs/banner_version_history_dialog.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/presentation/shared/dialogs/banner_version_history_dialog.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 class VersionCellCard extends StatelessWidget {
   final double version;

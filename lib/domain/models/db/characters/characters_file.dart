@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/models/models.dart';
+import 'package:leyline/domain/models/models.dart';
 
 part 'characters_file.freezed.dart';
 part 'characters_file.g.dart';

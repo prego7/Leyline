@@ -4,11 +4,11 @@ import 'package:bloc/bloc.dart';
 import 'package:bloc_concurrency/bloc_concurrency.dart';
 import 'package:darq/darq.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/errors.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/data_service.dart';
-import 'package:shiori/domain/services/telemetry_service.dart';
+import 'package:leyline/domain/errors.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/data_service.dart';
+import 'package:leyline/domain/services/telemetry_service.dart';
 
 part 'calculator_asc_materials_sessions_bloc.freezed.dart';
 part 'calculator_asc_materials_sessions_event.dart';

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:responsive_builder/responsive_builder.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/extensions/media_query_extensions.dart';
-import 'package:shiori/presentation/shared/nothing_found_column.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/shared/utils/enum_utils.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/extensions/media_query_extensions.dart';
+import 'package:leyline/presentation/shared/nothing_found_column.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/utils/enum_utils.dart';
 
 typedef _OnOk<TEnum> = void Function(List<TEnum> selected);
 //TODO: PROPER NAME FOR THIS WIDGET

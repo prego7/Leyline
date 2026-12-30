@@ -1,4 +1,4 @@
-import 'package:shiori/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
 
 class NotFoundError extends Error {
   //The id of the resource

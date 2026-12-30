@@ -1,5 +1,5 @@
 import 'package:hive_ce/hive.dart';
-import 'package:shiori/domain/models/entities/base_entity.dart';
+import 'package:leyline/domain/models/entities/base_entity.dart';
 
 part 'custom_build.g.dart';
 

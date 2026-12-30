@@ -1,6 +1,6 @@
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/file/file_infrastructure.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/file/file_infrastructure.dart';
 
 abstract class GenshinService {
   ArtifactFileService get artifacts;

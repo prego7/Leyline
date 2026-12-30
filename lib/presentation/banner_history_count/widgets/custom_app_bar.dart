@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/extensions/i18n_extensions.dart';
-import 'package:shiori/presentation/shared/item_common_with_name_appbar_search_delegate.dart';
-import 'package:shiori/presentation/shared/item_popupmenu_filter.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/wish_banner_history/wish_banner_history_page.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/extensions/i18n_extensions.dart';
+import 'package:leyline/presentation/shared/item_common_with_name_appbar_search_delegate.dart';
+import 'package:leyline/presentation/shared/item_popupmenu_filter.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/wish_banner_history/wish_banner_history_page.dart';
 
 class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
   const CustomAppBar();

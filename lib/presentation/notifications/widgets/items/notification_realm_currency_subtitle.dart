@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/notifications/widgets/items/notification_list_subtitle.dart';
-import 'package:shiori/presentation/shared/extensions/i18n_extensions.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/notifications/widgets/items/notification_list_subtitle.dart';
+import 'package:leyline/presentation/shared/extensions/i18n_extensions.dart';
 
 class NotificationRealmCurrencySubtitle extends StatelessWidget {
   final int initialRealmCurrency;

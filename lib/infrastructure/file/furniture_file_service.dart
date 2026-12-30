@@ -1,6 +1,6 @@
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/file/file_infrastructure.dart';
-import 'package:shiori/domain/services/resources_service.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/file/file_infrastructure.dart';
+import 'package:leyline/domain/services/resources_service.dart';
 
 class FurnitureFileServiceImpl extends FurnitureFileService {
   late FurnitureFile _furnitureFile;

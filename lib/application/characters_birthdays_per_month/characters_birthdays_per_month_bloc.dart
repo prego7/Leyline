@@ -1,9 +1,9 @@
 import 'package:bloc/bloc.dart';
 import 'package:bloc_concurrency/bloc_concurrency.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/genshin_service.dart';
-import 'package:shiori/domain/services/telemetry_service.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/genshin_service.dart';
+import 'package:leyline/domain/services/telemetry_service.dart';
 
 part 'characters_birthdays_per_month_bloc.freezed.dart';
 part 'characters_birthdays_per_month_event.dart';

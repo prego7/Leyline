@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:pull_to_refresh/pull_to_refresh.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/injection.dart';
-import 'package:shiori/presentation/game_codes/widgets/game_code_list_item.dart';
-import 'package:shiori/presentation/shared/details/detail_section.dart';
-import 'package:shiori/presentation/shared/dialogs/info_dialog.dart';
-import 'package:shiori/presentation/shared/loading.dart';
-import 'package:shiori/presentation/shared/mixins/app_fab_mixin.dart';
-import 'package:shiori/presentation/shared/nothing_found_column.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/shared/utils/toast_utils.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/injection.dart';
+import 'package:leyline/presentation/game_codes/widgets/game_code_list_item.dart';
+import 'package:leyline/presentation/shared/details/detail_section.dart';
+import 'package:leyline/presentation/shared/dialogs/info_dialog.dart';
+import 'package:leyline/presentation/shared/loading.dart';
+import 'package:leyline/presentation/shared/mixins/app_fab_mixin.dart';
+import 'package:leyline/presentation/shared/nothing_found_column.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/utils/toast_utils.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 class GameCodesPage extends StatefulWidget {

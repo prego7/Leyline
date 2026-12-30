@@ -1,7 +1,7 @@
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/entities.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/persistence/base_data_service.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/entities.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/persistence/base_data_service.dart';
 
 abstract class WishSimulatorDataService implements BaseDataService {
   Future<WishSimulatorBannerPullHistory> getBannerPullHistory(BannerItemType type, {Map<int, int>? defaultXStarCount});

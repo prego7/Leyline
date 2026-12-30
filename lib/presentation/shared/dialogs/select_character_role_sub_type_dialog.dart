@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/dialogs/select_enum_dialog.dart';
-import 'package:shiori/presentation/shared/extensions/i18n_extensions.dart';
-import 'package:shiori/presentation/shared/utils/enum_utils.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/dialogs/select_enum_dialog.dart';
+import 'package:leyline/presentation/shared/extensions/i18n_extensions.dart';
+import 'package:leyline/presentation/shared/utils/enum_utils.dart';
 
 class SelectCharacterRoleSubTypeDialog extends StatelessWidget {
   final List<CharacterRoleSubType> excluded;

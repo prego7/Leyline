@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/presentation/artifacts/artifacts_page.dart';
-import 'package:shiori/presentation/characters/characters_page.dart';
-import 'package:shiori/presentation/materials/materials_page.dart';
-import 'package:shiori/presentation/monsters/monsters_page.dart';
-import 'package:shiori/presentation/shared/images/circle_item_image.dart';
-import 'package:shiori/presentation/weapons/weapons_page.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/presentation/artifacts/artifacts_page.dart';
+import 'package:leyline/presentation/characters/characters_page.dart';
+import 'package:leyline/presentation/materials/materials_page.dart';
+import 'package:leyline/presentation/monsters/monsters_page.dart';
+import 'package:leyline/presentation/shared/images/circle_item_image.dart';
+import 'package:leyline/presentation/weapons/weapons_page.dart';
 
 class NotificationCircleItem extends StatelessWidget {
   final AppNotificationType type;

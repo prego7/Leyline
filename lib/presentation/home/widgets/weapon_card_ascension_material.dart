@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/presentation/home/widgets/ascension_material_item_card.dart';
-import 'package:shiori/presentation/shared/images/weapon_icon_image.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/presentation/home/widgets/ascension_material_item_card.dart';
+import 'package:leyline/presentation/shared/images/weapon_icon_image.dart';
 
 class WeaponCardAscensionMaterial extends StatelessWidget {
   final String itemKey;

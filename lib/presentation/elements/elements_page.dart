@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/injection.dart';
-import 'package:shiori/presentation/elements/widgets/sliver_element_debuffs.dart';
-import 'package:shiori/presentation/elements/widgets/sliver_element_reactions.dart';
-import 'package:shiori/presentation/elements/widgets/sliver_element_resonances.dart';
-import 'package:shiori/presentation/shared/loading.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/injection.dart';
+import 'package:leyline/presentation/elements/widgets/sliver_element_debuffs.dart';
+import 'package:leyline/presentation/elements/widgets/sliver_element_reactions.dart';
+import 'package:leyline/presentation/elements/widgets/sliver_element_resonances.dart';
+import 'package:leyline/presentation/shared/loading.dart';
 
 class ElementsPage extends StatelessWidget {
   @override

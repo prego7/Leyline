@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/artifacts/artifacts_page.dart';
-import 'package:shiori/presentation/characters/characters_page.dart';
-import 'package:shiori/presentation/home/home_page.dart';
-import 'package:shiori/presentation/map/map_page.dart';
-import 'package:shiori/presentation/settings/settings_page.dart';
-import 'package:shiori/presentation/shared/extensions/focus_scope_node_extensions.dart';
-import 'package:shiori/presentation/shared/mixins/scroll_to_top_on_double_tab_tap_mixin.dart';
-import 'package:shiori/presentation/shared/shiori_icons.dart';
-import 'package:shiori/presentation/weapons/weapons_page.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/artifacts/artifacts_page.dart';
+import 'package:leyline/presentation/characters/characters_page.dart';
+import 'package:leyline/presentation/home/home_page.dart';
+import 'package:leyline/presentation/map/map_page.dart';
+import 'package:leyline/presentation/settings/settings_page.dart';
+import 'package:leyline/presentation/shared/extensions/focus_scope_node_extensions.dart';
+import 'package:leyline/presentation/shared/mixins/scroll_to_top_on_double_tab_tap_mixin.dart';
+import 'package:leyline/presentation/shared/shiori_icons.dart';
+import 'package:leyline/presentation/weapons/weapons_page.dart';
 
 typedef OnWillPop = Future<bool> Function();
 

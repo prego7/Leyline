@@ -3,11 +3,11 @@ import 'dart:async';
 import 'package:bloc/bloc.dart';
 import 'package:bloc_concurrency/bloc_concurrency.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/data_service.dart';
-import 'package:shiori/domain/services/genshin_service.dart';
-import 'package:shiori/domain/services/logging_service.dart';
-import 'package:shiori/domain/services/telemetry_service.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/data_service.dart';
+import 'package:leyline/domain/services/genshin_service.dart';
+import 'package:leyline/domain/services/logging_service.dart';
+import 'package:leyline/domain/services/telemetry_service.dart';
 
 part 'tier_list_bloc.freezed.dart';
 part 'tier_list_event.dart';

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/enums/enums.dart';
+import 'package:leyline/domain/enums/enums.dart';
 
 extension AppThemeTypeExtensions on AppAccentColorType {
   Color getAccentColor() {

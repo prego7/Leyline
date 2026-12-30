@@ -3,17 +3,17 @@ import 'dart:async';
 import 'package:collection/collection.dart' show IterableExtension;
 import 'package:flutter/foundation.dart';
 import 'package:hive_ce_flutter/hive_flutter.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/check.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/errors.dart';
-import 'package:shiori/domain/models/entities.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/calculator_asc_materials_service.dart';
-import 'package:shiori/domain/services/genshin_service.dart';
-import 'package:shiori/domain/services/persistence/calculator_asc_materials_data_service.dart';
-import 'package:shiori/domain/services/persistence/inventory_data_service.dart';
-import 'package:shiori/domain/services/resources_service.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/check.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/errors.dart';
+import 'package:leyline/domain/models/entities.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/calculator_asc_materials_service.dart';
+import 'package:leyline/domain/services/genshin_service.dart';
+import 'package:leyline/domain/services/persistence/calculator_asc_materials_data_service.dart';
+import 'package:leyline/domain/services/persistence/inventory_data_service.dart';
+import 'package:leyline/domain/services/resources_service.dart';
 
 class CalculatorAscMaterialsDataServiceImpl implements CalculatorAscMaterialsDataService {
   final GenshinService _genshinService;

@@ -1,5 +1,5 @@
-name: shiori
-description: A Database app.
+name: leyline
+description: Leyline - community database for Genshin Impact.
 
 # The following line prevents the package from being accidentally published to
 # pub.dev using `pub publish`. This is preferred for private packages.
@@ -127,9 +127,9 @@ flutter_intl:
   enabled: true
 
 msix_config:
-  display_name: "Shiori for Genshin: Unofficial"
-  publisher_display_name: MiraiSoft
-  identity_name: 52493MiraiSoft.ShioriforGenshinUnofficial
+  display_name: "Leyline"
+  publisher_display_name: Leyline
+  identity_name: Leyline
   publisher: CN=58BF90DC-3D34-433E-A12B-4C504DF78641
   logo_path: assets\icon\icon.png
   languages: en
@@ -138,4 +138,4 @@ msix_config:
   toast_activator:
     clsid: "d49b0314-ee7a-4626-bf79-97cdb8a991bb"
     arguments: "msix-args"
-    display_name: "Shiori"
+    display_name: "Leyline"

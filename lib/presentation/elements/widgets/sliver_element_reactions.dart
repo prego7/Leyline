@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:responsive_grid/responsive_grid.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/elements/widgets/element_reaction_card.dart';
-import 'package:shiori/presentation/shared/details/detail_section.dart';
-import 'package:shiori/presentation/shared/nothing_found.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/elements/widgets/element_reaction_card.dart';
+import 'package:leyline/presentation/shared/details/detail_section.dart';
+import 'package:leyline/presentation/shared/nothing_found.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 class SliverElementReactions extends StatelessWidget {
   final List<ElementReactionCardModel> reactions;

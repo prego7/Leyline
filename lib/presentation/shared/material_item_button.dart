@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:shiori/presentation/material/material_page.dart' as mp;
+import 'package:leyline/presentation/material/material_page.dart' as mp;
 
 class MaterialItemButton extends StatelessWidget {
   final String itemKey;

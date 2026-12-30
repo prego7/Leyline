@@ -2,16 +2,16 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/enums/enums.dart' as enums;
-import 'package:shiori/domain/models/materials/material_card_model.dart';
-import 'package:shiori/domain/utils/currency_utils.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/material/material_page.dart' as mp;
-import 'package:shiori/presentation/shared/dialogs/item_quantity_dialog.dart';
-import 'package:shiori/presentation/shared/extensions/rarity_extensions.dart';
-import 'package:shiori/presentation/shared/gradient_card.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/enums/enums.dart' as enums;
+import 'package:leyline/domain/models/materials/material_card_model.dart';
+import 'package:leyline/domain/utils/currency_utils.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/material/material_page.dart' as mp;
+import 'package:leyline/presentation/shared/dialogs/item_quantity_dialog.dart';
+import 'package:leyline/presentation/shared/extensions/rarity_extensions.dart';
+import 'package:leyline/presentation/shared/gradient_card.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 import 'package:transparent_image/transparent_image.dart';
 
 class MaterialCard extends StatelessWidget {

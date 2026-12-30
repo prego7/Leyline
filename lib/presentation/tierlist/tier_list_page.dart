@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:screenshot/screenshot.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/extensions/iterable_extensions.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/injection.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/shared/utils/screenshot_utils.dart';
-import 'package:shiori/presentation/tierlist/widgets/tierlist_fab.dart';
-import 'package:shiori/presentation/tierlist/widgets/tierlist_row.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/extensions/iterable_extensions.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/injection.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/utils/screenshot_utils.dart';
+import 'package:leyline/presentation/tierlist/widgets/tierlist_fab.dart';
+import 'package:leyline/presentation/tierlist/widgets/tierlist_row.dart';
 
 class TierListPage extends StatefulWidget {
   @override

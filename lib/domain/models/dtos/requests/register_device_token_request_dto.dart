@@ -1,6 +1,6 @@
 import 'package:json_annotation/json_annotation.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/dtos/requests/base_request_dto.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/dtos/requests/base_request_dto.dart';
 
 part 'register_device_token_request_dto.g.dart';
 

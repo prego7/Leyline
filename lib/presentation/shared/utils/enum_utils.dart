@@ -1,4 +1,4 @@
-import 'package:shiori/domain/extensions/iterable_extensions.dart';
+import 'package:leyline/domain/extensions/iterable_extensions.dart';
 
 class TranslatedEnum<TEnum> {
   final TEnum enumValue;

@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:shiori/domain/enums/enums.dart';
+import 'package:leyline/domain/enums/enums.dart';
 
 abstract class NotificationService {
   Future<void> init();

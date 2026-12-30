@@ -1,9 +1,9 @@
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/data_service.dart';
-import 'package:shiori/domain/services/device_info_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
-import 'package:shiori/domain/services/telemetry_service.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/data_service.dart';
+import 'package:leyline/domain/services/device_info_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
+import 'package:leyline/domain/services/telemetry_service.dart';
 
 class TelemetryServiceImpl implements TelemetryService {
   final DeviceInfoService _deviceInfoService;

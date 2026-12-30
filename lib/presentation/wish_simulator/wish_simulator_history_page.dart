@@ -2,21 +2,21 @@ import 'dart:ui';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/iterable_extensions.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/wish_banner_constants.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/injection.dart';
-import 'package:shiori/presentation/character/character_page.dart';
-import 'package:shiori/presentation/shared/dialogs/confirm_dialog.dart';
-import 'package:shiori/presentation/shared/extensions/i18n_extensions.dart';
-import 'package:shiori/presentation/shared/item_popupmenu_filter.dart';
-import 'package:shiori/presentation/shared/loading.dart';
-import 'package:shiori/presentation/shared/nothing_found_column.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/weapon/weapon_page.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/iterable_extensions.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/wish_banner_constants.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/injection.dart';
+import 'package:leyline/presentation/character/character_page.dart';
+import 'package:leyline/presentation/shared/dialogs/confirm_dialog.dart';
+import 'package:leyline/presentation/shared/extensions/i18n_extensions.dart';
+import 'package:leyline/presentation/shared/item_popupmenu_filter.dart';
+import 'package:leyline/presentation/shared/loading.dart';
+import 'package:leyline/presentation/shared/nothing_found_column.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/weapon/weapon_page.dart';
 
 class _CustomRoute extends PageRoute<void> {
   final WidgetBuilder builder;

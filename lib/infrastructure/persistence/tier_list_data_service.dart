@@ -1,11 +1,11 @@
 import 'package:darq/darq.dart';
 import 'package:hive_ce_flutter/hive_flutter.dart';
-import 'package:shiori/domain/extensions/iterable_extensions.dart';
-import 'package:shiori/domain/models/entities.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/genshin_service.dart';
-import 'package:shiori/domain/services/persistence/tier_list_data_service.dart';
-import 'package:shiori/domain/services/resources_service.dart';
+import 'package:leyline/domain/extensions/iterable_extensions.dart';
+import 'package:leyline/domain/models/entities.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/genshin_service.dart';
+import 'package:leyline/domain/services/persistence/tier_list_data_service.dart';
+import 'package:leyline/domain/services/resources_service.dart';
 
 class TierListDataServiceImpl implements TierListDataService {
   final GenshinService _genshinService;

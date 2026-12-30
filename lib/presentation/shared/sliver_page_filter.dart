@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/presentation/shared/search_box.dart';
+import 'package:leyline/presentation/shared/search_box.dart';
 
 class SliverPageFilter extends StatelessWidget {
   final String title;

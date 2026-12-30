@@ -1,5 +1,5 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/models/models.dart';
+import 'package:leyline/domain/models/models.dart';
 
 part 'wish_banner_history_grouped_period_model.freezed.dart';
 

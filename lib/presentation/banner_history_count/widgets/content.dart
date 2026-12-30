@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/presentation/shared/dialogs/item_release_history_dialog.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/presentation/shared/dialogs/item_release_history_dialog.dart';
 
 class ContentCard extends StatelessWidget {
   final BannerHistoryItemModel banner;

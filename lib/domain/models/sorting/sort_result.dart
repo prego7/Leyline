@@ -1,4 +1,4 @@
-import 'package:shiori/domain/models/sorting/sortable_item.dart';
+import 'package:leyline/domain/models/sorting/sortable_item.dart';
 
 class SortResult<T extends SortableItem> {
   final bool somethingChanged;

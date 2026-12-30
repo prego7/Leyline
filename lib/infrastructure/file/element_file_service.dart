@@ -1,7 +1,7 @@
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/file/element_file_service.dart';
-import 'package:shiori/domain/services/file/translation_file_service.dart';
-import 'package:shiori/domain/services/resources_service.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/file/element_file_service.dart';
+import 'package:leyline/domain/services/file/translation_file_service.dart';
+import 'package:leyline/domain/services/resources_service.dart';
 
 class ElementFileServiceImpl extends ElementFileService {
   final TranslationFileService _translations;

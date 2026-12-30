@@ -1,12 +1,12 @@
 import 'package:intl/intl.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/datetime_extensions.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/locale_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
-import 'package:shiori/domain/utils/date_utils.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/datetime_extensions.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/locale_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
+import 'package:leyline/domain/utils/date_utils.dart';
 
 class LocaleServiceImpl implements LocaleService {
   final SettingsService _settingsService;

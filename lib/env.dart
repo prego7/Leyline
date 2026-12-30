@@ -69,3 +69,5 @@ abstract class CommonEnv {
   @EnviedField(varName: 'LETS_ENCRYPT_KEY')
   static const String letsEncryptKey = _CommonEnv.letsEncryptKey;
 }
+
+// Leyline fork: envied config loaded from .env.common/.env.dev/.env.prod

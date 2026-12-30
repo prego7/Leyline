@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/presentation/shared/nothing_found_column.dart';
+import 'package:leyline/presentation/shared/nothing_found_column.dart';
 
 class SliverNothingFound extends StatelessWidget {
   final String? msg;

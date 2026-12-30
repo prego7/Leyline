@@ -4,11 +4,11 @@ import 'package:bloc/bloc.dart';
 import 'package:bloc_concurrency/bloc_concurrency.dart';
 import 'package:flutter/foundation.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/services/device_info_service.dart';
-import 'package:shiori/domain/services/purchase_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/services/device_info_service.dart';
+import 'package:leyline/domain/services/purchase_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
 
 part 'settings_bloc.freezed.dart';
 part 'settings_event.dart';

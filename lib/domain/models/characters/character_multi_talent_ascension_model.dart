@@ -1,4 +1,4 @@
-import 'package:shiori/domain/models/models.dart';
+import 'package:leyline/domain/models/models.dart';
 
 class CharacterMultiTalentAscensionModel {
   final int number;

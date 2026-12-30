@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/custom_builds/custom_build_team_character_model.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/dialogs/select_character_role_sub_type_dialog.dart';
-import 'package:shiori/presentation/shared/dialogs/select_character_role_type_dialog.dart';
-import 'package:shiori/presentation/shared/extensions/i18n_extensions.dart';
-import 'package:shiori/presentation/shared/images/character_icon_image.dart';
-import 'package:shiori/presentation/shared/item_popupmenu_filter.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/custom_builds/custom_build_team_character_model.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/dialogs/select_character_role_sub_type_dialog.dart';
+import 'package:leyline/presentation/shared/dialogs/select_character_role_type_dialog.dart';
+import 'package:leyline/presentation/shared/extensions/i18n_extensions.dart';
+import 'package:leyline/presentation/shared/images/character_icon_image.dart';
+import 'package:leyline/presentation/shared/item_popupmenu_filter.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 enum _Options {
   delete,

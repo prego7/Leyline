@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/common_table_cell.dart';
-import 'package:shiori/presentation/shared/details/detail_section.dart';
-import 'package:shiori/presentation/shared/extensions/i18n_extensions.dart';
-import 'package:shiori/presentation/shared/extensions/media_query_extensions.dart';
-import 'package:shiori/presentation/shared/number_picker.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/common_table_cell.dart';
+import 'package:leyline/presentation/shared/details/detail_section.dart';
+import 'package:leyline/presentation/shared/extensions/i18n_extensions.dart';
+import 'package:leyline/presentation/shared/extensions/media_query_extensions.dart';
+import 'package:leyline/presentation/shared/number_picker.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 class StatValue {
   final String title;

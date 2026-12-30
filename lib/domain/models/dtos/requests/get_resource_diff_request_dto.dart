@@ -1,5 +1,5 @@
 import 'package:json_annotation/json_annotation.dart';
-import 'package:shiori/domain/models/dtos/requests/base_request_dto.dart';
+import 'package:leyline/domain/models/dtos/requests/base_request_dto.dart';
 
 part 'get_resource_diff_request_dto.g.dart';
 

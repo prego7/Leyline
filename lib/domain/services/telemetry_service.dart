@@ -1,7 +1,7 @@
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/data_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/data_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
 
 abstract class TelemetryService {
   void init(SettingsService settingsService, DataService dataService);

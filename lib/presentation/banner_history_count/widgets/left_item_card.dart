@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/character/character_page.dart';
-import 'package:shiori/presentation/shared/dialogs/item_release_history_dialog.dart';
-import 'package:shiori/presentation/shared/extensions/rarity_extensions.dart';
-import 'package:shiori/presentation/shared/gradient_card.dart';
-import 'package:shiori/presentation/shared/images/character_icon_image.dart';
-import 'package:shiori/presentation/shared/images/weapon_icon_image.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/weapon/weapon_page.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/character/character_page.dart';
+import 'package:leyline/presentation/shared/dialogs/item_release_history_dialog.dart';
+import 'package:leyline/presentation/shared/extensions/rarity_extensions.dart';
+import 'package:leyline/presentation/shared/gradient_card.dart';
+import 'package:leyline/presentation/shared/images/character_icon_image.dart';
+import 'package:leyline/presentation/shared/images/weapon_icon_image.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/weapon/weapon_page.dart';
 
 enum _ItemOptionsType {
   details,

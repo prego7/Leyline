@@ -1,6 +1,6 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/wish_banner_constants.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/wish_banner_constants.dart';
 
 part 'wish_simulator_banner_item_model.freezed.dart';
 

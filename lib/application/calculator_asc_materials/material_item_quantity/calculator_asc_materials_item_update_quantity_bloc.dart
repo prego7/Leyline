@@ -1,9 +1,9 @@
 import 'package:bloc_concurrency/bloc_concurrency.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/enums/item_type.dart';
-import 'package:shiori/domain/services/data_service.dart';
-import 'package:shiori/domain/services/telemetry_service.dart';
+import 'package:leyline/domain/enums/item_type.dart';
+import 'package:leyline/domain/services/data_service.dart';
+import 'package:leyline/domain/services/telemetry_service.dart';
 
 part 'calculator_asc_materials_item_update_quantity_bloc.freezed.dart';
 part 'calculator_asc_materials_item_update_quantity_event.dart';

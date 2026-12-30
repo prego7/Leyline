@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/extensions/media_query_extensions.dart';
-import 'package:shiori/presentation/shared/utils/toast_utils.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/extensions/media_query_extensions.dart';
+import 'package:leyline/presentation/shared/utils/toast_utils.dart';
 
 class SortItemsDialog<TItem extends SortableItem> extends StatefulWidget {
   final List<TItem> items;

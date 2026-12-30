@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:shiori/generated/l10n.dart';
+import 'package:leyline/generated/l10n.dart';
 import 'package:transparent_image/transparent_image.dart';
 
 class CharacterAscensionMaterials extends StatelessWidget {

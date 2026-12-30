@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/assets.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/utils/format_utils.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/injection.dart';
-import 'package:shiori/presentation/shared/dialogs/confirm_dialog.dart';
-import 'package:shiori/presentation/shared/extensions/app_theme_type_extensions.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/assets.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/utils/format_utils.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/injection.dart';
+import 'package:leyline/presentation/shared/dialogs/confirm_dialog.dart';
+import 'package:leyline/presentation/shared/extensions/app_theme_type_extensions.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
 class SplashPage extends StatelessWidget {

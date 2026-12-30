@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 typedef OnAddOrRemove = void Function(int);
 typedef GetValueString = String Function(int);

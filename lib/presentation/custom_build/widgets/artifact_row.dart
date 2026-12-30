@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/artifacts/artifacts_page.dart';
-import 'package:shiori/presentation/artifacts/widgets/artifact_card.dart';
-import 'package:shiori/presentation/custom_build/widgets/artifact_substats_dialog.dart';
-import 'package:shiori/presentation/shared/dialogs/select_stat_type_dialog.dart';
-import 'package:shiori/presentation/shared/extensions/i18n_extensions.dart';
-import 'package:shiori/presentation/shared/item_popupmenu_filter.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/shared/sub_stats_to_focus.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/artifacts/artifacts_page.dart';
+import 'package:leyline/presentation/artifacts/widgets/artifact_card.dart';
+import 'package:leyline/presentation/custom_build/widgets/artifact_substats_dialog.dart';
+import 'package:leyline/presentation/shared/dialogs/select_stat_type_dialog.dart';
+import 'package:leyline/presentation/shared/extensions/i18n_extensions.dart';
+import 'package:leyline/presentation/shared/item_popupmenu_filter.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/sub_stats_to_focus.dart';
 
 enum _Options {
   subStats,

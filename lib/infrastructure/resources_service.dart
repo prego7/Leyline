@@ -5,20 +5,20 @@ import 'package:darq/darq.dart';
 import 'package:flutter/foundation.dart';
 import 'package:path/path.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:shiori/domain/assets.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/models/dtos.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/api_service.dart';
-import 'package:shiori/domain/services/logging_service.dart';
-import 'package:shiori/domain/services/network_service.dart';
-import 'package:shiori/domain/services/resources_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
-import 'package:shiori/env.dart';
+import 'package:leyline/domain/assets.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/models/dtos.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/api_service.dart';
+import 'package:leyline/domain/services/logging_service.dart';
+import 'package:leyline/domain/services/network_service.dart';
+import 'package:leyline/domain/services/resources_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
+import 'package:leyline/env.dart';
 
-const _tempDirName = 'shiori_temp';
-const _tempAssetsDirName = 'shiori_assets';
+const _tempDirName = 'leyline_temp';
+const _tempAssetsDirName = 'leyline_assets';
 
 class ResourceServiceImpl implements ResourceService {
   final LoggingService _loggingService;

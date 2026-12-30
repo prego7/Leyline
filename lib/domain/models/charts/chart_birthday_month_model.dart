@@ -1,5 +1,5 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/models/items/item_common.dart';
+import 'package:leyline/domain/models/items/item_common.dart';
 
 part 'chart_birthday_month_model.freezed.dart';
 

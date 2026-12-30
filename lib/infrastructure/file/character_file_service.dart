@@ -1,15 +1,15 @@
 import 'dart:math';
 
 import 'package:collection/collection.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/errors.dart';
-import 'package:shiori/domain/extensions/datetime_extensions.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/file/file_infrastructure.dart';
-import 'package:shiori/domain/services/locale_service.dart';
-import 'package:shiori/domain/services/resources_service.dart';
-import 'package:shiori/domain/utils/date_utils.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/errors.dart';
+import 'package:leyline/domain/extensions/datetime_extensions.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/file/file_infrastructure.dart';
+import 'package:leyline/domain/services/locale_service.dart';
+import 'package:leyline/domain/services/resources_service.dart';
+import 'package:leyline/domain/utils/date_utils.dart';
 
 class CharacterFileServiceImpl extends CharacterFileService {
   final ResourceService _resourceService;

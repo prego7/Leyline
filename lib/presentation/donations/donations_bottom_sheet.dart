@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/injection.dart';
-import 'package:shiori/presentation/shared/bottom_sheets/common_bottom_sheet.dart';
-import 'package:shiori/presentation/shared/bottom_sheets/common_button_bar.dart';
-import 'package:shiori/presentation/shared/loading.dart';
-import 'package:shiori/presentation/shared/nothing_found_column.dart';
-import 'package:shiori/presentation/shared/shiori_icons.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/shared/utils/toast_utils.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/injection.dart';
+import 'package:leyline/presentation/shared/bottom_sheets/common_bottom_sheet.dart';
+import 'package:leyline/presentation/shared/bottom_sheets/common_button_bar.dart';
+import 'package:leyline/presentation/shared/loading.dart';
+import 'package:leyline/presentation/shared/nothing_found_column.dart';
+import 'package:leyline/presentation/shared/shiori_icons.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/utils/toast_utils.dart';
 
 class DonationsBottomSheet extends StatelessWidget {
   const DonationsBottomSheet({super.key});

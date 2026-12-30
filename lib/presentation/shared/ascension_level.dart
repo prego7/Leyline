@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/assets.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/assets.dart';
 
 typedef OnSave = void Function(int newValue);
 

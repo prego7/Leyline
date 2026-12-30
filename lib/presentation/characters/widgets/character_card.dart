@@ -2,22 +2,22 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/weapon_type_extensions.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/character/character_page.dart';
-import 'package:shiori/presentation/characters/widgets/character_ascension_materials.dart';
-import 'package:shiori/presentation/shared/custom_divider.dart';
-import 'package:shiori/presentation/shared/extensions/element_type_extensions.dart';
-import 'package:shiori/presentation/shared/extensions/i18n_extensions.dart';
-import 'package:shiori/presentation/shared/images/comingsoon_new_avatar.dart';
-import 'package:shiori/presentation/shared/images/element_image.dart';
-import 'package:shiori/presentation/shared/images/rarity.dart';
-import 'package:shiori/presentation/shared/loading.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/shared/utils/toast_utils.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/weapon_type_extensions.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/character/character_page.dart';
+import 'package:leyline/presentation/characters/widgets/character_ascension_materials.dart';
+import 'package:leyline/presentation/shared/custom_divider.dart';
+import 'package:leyline/presentation/shared/extensions/element_type_extensions.dart';
+import 'package:leyline/presentation/shared/extensions/i18n_extensions.dart';
+import 'package:leyline/presentation/shared/images/comingsoon_new_avatar.dart';
+import 'package:leyline/presentation/shared/images/element_image.dart';
+import 'package:leyline/presentation/shared/images/rarity.dart';
+import 'package:leyline/presentation/shared/loading.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/utils/toast_utils.dart';
 import 'package:transparent_image/transparent_image.dart';
 
 class CharacterCard extends StatelessWidget {

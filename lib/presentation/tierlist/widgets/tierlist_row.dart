@@ -2,14 +2,14 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/images/character_icon_image.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/shared/utils/size_utils.dart';
-import 'package:shiori/presentation/tierlist/widgets/rename_tierlist_dialog.dart';
-import 'package:shiori/presentation/tierlist/widgets/tierlist_row_color_picker.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/images/character_icon_image.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/utils/size_utils.dart';
+import 'package:leyline/presentation/tierlist/widgets/rename_tierlist_dialog.dart';
+import 'package:leyline/presentation/tierlist/widgets/tierlist_row_color_picker.dart';
 
 enum TierListRowOptionsType {
   addRowAbove,

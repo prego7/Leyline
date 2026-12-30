@@ -3,14 +3,14 @@ import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:responsive_builder/responsive_builder.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/settings/widgets/about_settings_card.dart';
-import 'package:shiori/presentation/settings/widgets/accent_color_settings_card.dart';
-import 'package:shiori/presentation/settings/widgets/credits_settings_card.dart';
-import 'package:shiori/presentation/settings/widgets/language_settings_card.dart';
-import 'package:shiori/presentation/settings/widgets/other_settings.dart';
-import 'package:shiori/presentation/settings/widgets/theme_settings_card.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/settings/widgets/about_settings_card.dart';
+import 'package:leyline/presentation/settings/widgets/accent_color_settings_card.dart';
+import 'package:leyline/presentation/settings/widgets/credits_settings_card.dart';
+import 'package:leyline/presentation/settings/widgets/language_settings_card.dart';
+import 'package:leyline/presentation/settings/widgets/other_settings.dart';
+import 'package:leyline/presentation/settings/widgets/theme_settings_card.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 class SettingsPage extends StatelessWidget {
   final showDonationUI = !kIsWeb && (Platform.isAndroid || Platform.isIOS || Platform.isMacOS);

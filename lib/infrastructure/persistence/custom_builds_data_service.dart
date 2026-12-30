@@ -1,12 +1,12 @@
 import 'package:hive_ce/hive.dart';
-import 'package:shiori/domain/check.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/errors.dart';
-import 'package:shiori/domain/models/entities.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/genshin_service.dart';
-import 'package:shiori/domain/services/persistence/custom_builds_data_service.dart';
-import 'package:shiori/domain/services/resources_service.dart';
+import 'package:leyline/domain/check.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/errors.dart';
+import 'package:leyline/domain/models/entities.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/genshin_service.dart';
+import 'package:leyline/domain/services/persistence/custom_builds_data_service.dart';
+import 'package:leyline/domain/services/resources_service.dart';
 
 class CustomBuildsDataServiceImpl implements CustomBuildsDataService {
   final GenshinService _genshinService;

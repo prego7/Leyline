@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/injection.dart';
-import 'package:shiori/presentation/shared/app_webview.dart';
-import 'package:shiori/presentation/shared/loading.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/injection.dart';
+import 'package:leyline/presentation/shared/app_webview.dart';
+import 'package:leyline/presentation/shared/loading.dart';
 
 const _script = '''
     let wasRemoved = false;

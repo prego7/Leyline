@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/inventory/inventory_bloc.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/injection.dart';
-import 'package:shiori/presentation/inventory/widgets/characters_inventory_tab_page.dart';
-import 'package:shiori/presentation/inventory/widgets/clear_all_dialog.dart';
-import 'package:shiori/presentation/inventory/widgets/materials_inventory_tab_page.dart';
-import 'package:shiori/presentation/inventory/widgets/weapons_inventory_tab_page.dart';
-import 'package:shiori/presentation/shared/shiori_icons.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/application/inventory/inventory_bloc.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/injection.dart';
+import 'package:leyline/presentation/inventory/widgets/characters_inventory_tab_page.dart';
+import 'package:leyline/presentation/inventory/widgets/clear_all_dialog.dart';
+import 'package:leyline/presentation/inventory/widgets/materials_inventory_tab_page.dart';
+import 'package:leyline/presentation/inventory/widgets/weapons_inventory_tab_page.dart';
+import 'package:leyline/presentation/shared/shiori_icons.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 class InventoryPage extends StatelessWidget {
   @override

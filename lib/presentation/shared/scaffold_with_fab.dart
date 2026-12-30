@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/presentation/shared/extensions/focus_scope_node_extensions.dart';
-import 'package:shiori/presentation/shared/mixins/app_fab_mixin.dart';
+import 'package:leyline/presentation/shared/extensions/focus_scope_node_extensions.dart';
+import 'package:leyline/presentation/shared/mixins/app_fab_mixin.dart';
 
 class ScaffoldWithFab extends StatefulWidget {
   final Widget child;

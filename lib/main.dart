@@ -3,29 +3,33 @@ import 'dart:io';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/services/api_service.dart';
-import 'package:shiori/domain/services/calculator_asc_materials_service.dart';
-import 'package:shiori/domain/services/data_service.dart';
-import 'package:shiori/domain/services/device_info_service.dart';
-import 'package:shiori/domain/services/genshin_service.dart';
-import 'package:shiori/domain/services/locale_service.dart';
-import 'package:shiori/domain/services/logging_service.dart';
-import 'package:shiori/domain/services/network_service.dart';
-import 'package:shiori/domain/services/notification_service.dart';
-import 'package:shiori/domain/services/purchase_service.dart';
-import 'package:shiori/domain/services/resources_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
-import 'package:shiori/domain/services/telemetry_service.dart';
-import 'package:shiori/firebase_options.dart';
-import 'package:shiori/injection.dart';
-import 'package:shiori/presentation/app_widget.dart';
-import 'package:shiori/presentation/shared/utils/size_utils.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/services/api_service.dart';
+import 'package:leyline/domain/services/calculator_asc_materials_service.dart';
+import 'package:leyline/domain/services/data_service.dart';
+import 'package:leyline/domain/services/device_info_service.dart';
+import 'package:leyline/domain/services/genshin_service.dart';
+import 'package:leyline/domain/services/locale_service.dart';
+import 'package:leyline/domain/services/logging_service.dart';
+import 'package:leyline/domain/services/network_service.dart';
+import 'package:leyline/domain/services/notification_service.dart';
+import 'package:leyline/domain/services/purchase_service.dart';
+import 'package:leyline/domain/services/resources_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
+import 'package:leyline/domain/services/telemetry_service.dart';
+import 'package:leyline/firebase_options.dart';
+import 'package:leyline/injection.dart';
+import 'package:leyline/presentation/app_widget.dart';
+import 'package:leyline/presentation/shared/utils/size_utils.dart';
 import 'package:window_size/window_size.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  // Firebase (core/messaging) is available on Android, iOS and macOS only;
+  // on Linux/Windows we skip it to avoid MissingPluginException at startup.
+  if (Platform.isAndroid || Platform.isIOS || Platform.isMacOS) {
+    await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  }
   await Injection.init();
   if (Platform.isWindows || Platform.isLinux || Platform.isMacOS) {
     setWindowMinSize(SizeUtils.minSizeOnDesktop);

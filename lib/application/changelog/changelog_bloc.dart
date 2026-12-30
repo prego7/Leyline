@@ -1,7 +1,7 @@
 import 'package:bloc/bloc.dart';
 import 'package:bloc_concurrency/bloc_concurrency.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:shiori/domain/services/changelog_provider.dart';
+import 'package:leyline/domain/services/changelog_provider.dart';
 
 part 'changelog_bloc.freezed.dart';
 part 'changelog_event.dart';

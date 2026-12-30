@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/artifacts/widgets/artifact_card.dart';
-import 'package:shiori/presentation/artifacts/widgets/artifact_info_card.dart';
-import 'package:shiori/presentation/shared/loading.dart';
-import 'package:shiori/presentation/shared/sliver_nothing_found.dart';
-import 'package:shiori/presentation/shared/sliver_page_filter.dart';
-import 'package:shiori/presentation/shared/sliver_scaffold_with_fab.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/shared/utils/modal_bottom_sheet_utils.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/artifacts/widgets/artifact_card.dart';
+import 'package:leyline/presentation/artifacts/widgets/artifact_info_card.dart';
+import 'package:leyline/presentation/shared/loading.dart';
+import 'package:leyline/presentation/shared/sliver_nothing_found.dart';
+import 'package:leyline/presentation/shared/sliver_page_filter.dart';
+import 'package:leyline/presentation/shared/sliver_scaffold_with_fab.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/utils/modal_bottom_sheet_utils.dart';
 
 class ArtifactsPage extends StatefulWidget {
   final bool isInSelectionMode;

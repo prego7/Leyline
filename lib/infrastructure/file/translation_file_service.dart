@@ -1,7 +1,7 @@
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/file/translation_file_service.dart';
-import 'package:shiori/domain/services/resources_service.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/file/translation_file_service.dart';
+import 'package:leyline/domain/services/resources_service.dart';
 
 class TranslationFileServiceImpl extends TranslationFileService {
   late TranslationFile _translationFile;

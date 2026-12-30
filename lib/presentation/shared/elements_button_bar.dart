@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/shared/extensions/element_type_extensions.dart';
-import 'package:shiori/presentation/shared/extensions/i18n_extensions.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/shared/extensions/element_type_extensions.dart';
+import 'package:leyline/presentation/shared/extensions/i18n_extensions.dart';
 
 class ElementsButtonBar extends StatelessWidget {
   final List<ElementType> selectedValues;

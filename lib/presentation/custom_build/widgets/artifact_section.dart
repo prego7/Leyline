@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/artifacts/artifacts_page.dart';
-import 'package:shiori/presentation/custom_build/widgets/artifact_row.dart';
-import 'package:shiori/presentation/shared/dialogs/select_artifact_type_dialog.dart';
-import 'package:shiori/presentation/shared/dialogs/select_stat_type_dialog.dart';
-import 'package:shiori/presentation/shared/extensions/element_type_extensions.dart';
-import 'package:shiori/presentation/shared/loading.dart';
-import 'package:shiori/presentation/shared/nothing_found.dart';
-import 'package:shiori/presentation/shared/styles.dart';
-import 'package:shiori/presentation/shared/sub_stats_to_focus.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/artifacts/artifacts_page.dart';
+import 'package:leyline/presentation/custom_build/widgets/artifact_row.dart';
+import 'package:leyline/presentation/shared/dialogs/select_artifact_type_dialog.dart';
+import 'package:leyline/presentation/shared/dialogs/select_stat_type_dialog.dart';
+import 'package:leyline/presentation/shared/extensions/element_type_extensions.dart';
+import 'package:leyline/presentation/shared/loading.dart';
+import 'package:leyline/presentation/shared/nothing_found.dart';
+import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/sub_stats_to_focus.dart';
 
 class ArtifactSection extends StatelessWidget {
   final double maxItemImageWidth;

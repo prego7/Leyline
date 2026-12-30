@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/presentation/shared/app_fab.dart';
-import 'package:shiori/presentation/shared/mixins/app_fab_mixin.dart';
-import 'package:shiori/presentation/weapons/weapons_page.dart';
-import 'package:shiori/presentation/weapons/widgets/weapon_card.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/presentation/shared/app_fab.dart';
+import 'package:leyline/presentation/shared/mixins/app_fab_mixin.dart';
+import 'package:leyline/presentation/weapons/weapons_page.dart';
+import 'package:leyline/presentation/weapons/widgets/weapon_card.dart';
 
 class WeaponsInventoryTabPage extends StatefulWidget {
   @override

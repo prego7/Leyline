@@ -1,4 +1,4 @@
-import 'package:shiori/domain/enums/enums.dart';
+import 'package:leyline/domain/enums/enums.dart';
 
 class CharacterSkillCardModel {
   final String image;

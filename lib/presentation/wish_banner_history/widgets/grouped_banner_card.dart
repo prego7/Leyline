@@ -2,12 +2,12 @@ import 'dart:io';
 
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
-import 'package:shiori/domain/extensions/iterable_extensions.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/wish_banner_constants.dart';
-import 'package:shiori/generated/l10n.dart';
-import 'package:shiori/presentation/character/character_page.dart';
-import 'package:shiori/presentation/weapon/weapon_page.dart';
+import 'package:leyline/domain/extensions/iterable_extensions.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/wish_banner_constants.dart';
+import 'package:leyline/generated/l10n.dart';
+import 'package:leyline/presentation/character/character_page.dart';
+import 'package:leyline/presentation/weapon/weapon_page.dart';
 
 typedef OnGroupedBannerCardTap = void Function(WishBannerHistoryPartItemModel banner);
 

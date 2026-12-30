@@ -5,16 +5,16 @@ import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:path/path.dart' as path;
 import 'package:path_provider/path_provider.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/backup_restore_service.dart';
-import 'package:shiori/domain/services/data_service.dart';
-import 'package:shiori/domain/services/device_info_service.dart';
-import 'package:shiori/domain/services/logging_service.dart';
-import 'package:shiori/domain/services/notification_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/backup_restore_service.dart';
+import 'package:leyline/domain/services/data_service.dart';
+import 'package:leyline/domain/services/device_info_service.dart';
+import 'package:leyline/domain/services/logging_service.dart';
+import 'package:leyline/domain/services/notification_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
 import 'package:version/version.dart';
 
 class BackupRestoreServiceImpl implements BackupRestoreService {
@@ -245,7 +245,7 @@ class BackupRestoreServiceImpl implements BackupRestoreService {
   }
 
   Future<String> _generateFilePath({String? customFilename}) async {
-    final filename = customFilename ?? 'shiori_backup_${DateTime.now().millisecondsSinceEpoch}$backupFileExtension';
+    final filename = customFilename ?? 'leyline_backup_${DateTime.now().millisecondsSinceEpoch}$backupFileExtension';
     final dirPath = await _getBackupDir();
     final filePath = path.join(dirPath, filename);
     final file = File(filePath);

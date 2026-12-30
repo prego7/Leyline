@@ -4,12 +4,12 @@ import 'package:collection/collection.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/extensions/string_extensions.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/logging_service.dart';
-import 'package:shiori/domain/services/purchase_service.dart';
-import 'package:shiori/env.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/extensions/string_extensions.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/logging_service.dart';
+import 'package:leyline/domain/services/purchase_service.dart';
+import 'package:leyline/env.dart';
 
 class PurchaseServiceImpl implements PurchaseService {
   final LoggingService _loggingService;
@@ -68,6 +68,9 @@ class PurchaseServiceImpl implements PurchaseService {
   @override
   Future<bool> canMakePurchases() async {
     try {
+      if (!await isPlatformSupported()) {
+        return false;
+      }
       return await Purchases.canMakePayments();
     } catch (e, s) {
       _handleError('canMakePurchases', e, s);
@@ -78,6 +81,9 @@ class PurchaseServiceImpl implements PurchaseService {
   @override
   Future<List<PackageItemModel>> getInAppPurchases() async {
     try {
+      if (!await isPlatformSupported()) {
+        return [];
+      }
       final offerings = await Purchases.getOfferings();
       return offerings.all.values
           .expand((o) => o.availablePackages)
@@ -100,6 +106,9 @@ class PurchaseServiceImpl implements PurchaseService {
   @override
   Future<bool> purchase(String identifier, String offeringIdentifier) async {
     try {
+      if (!await isPlatformSupported()) {
+        return false;
+      }
       //behind the scenes, the purchase method just uses two params...
       //that's why I create dummy object to satisfy the constructor
       const dummyProduct = StoreProduct('', '', '', 0, '0', '');
@@ -120,6 +129,9 @@ class PurchaseServiceImpl implements PurchaseService {
   @override
   Future<bool> restorePurchases({String? entitlementIdentifier}) async {
     try {
+      if (!await isPlatformSupported()) {
+        return false;
+      }
       _unlockedFeatures = null;
       await Purchases.restorePurchases();
       final features = await _getUnlockedFeatures(entitlementIdentifier: entitlementIdentifier);

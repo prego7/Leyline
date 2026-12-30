@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:shiori/presentation/shared/styles.dart';
+import 'package:leyline/presentation/shared/styles.dart';
 
 class CardRow {
   final CardColumn left;

@@ -1,5 +1,5 @@
 import 'package:json_annotation/json_annotation.dart';
-import 'package:shiori/domain/models/dtos.dart';
+import 'package:leyline/domain/models/dtos.dart';
 
 part 'api_list_response_dto.g.dart';
 
