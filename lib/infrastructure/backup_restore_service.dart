@@ -117,6 +117,90 @@ class BackupRestoreServiceImpl implements BackupRestoreService {
   }
 
   @override
+  Future<String> exportToJson(List<AppBackupDataType> dataTypes) async {
+    if (dataTypes.isEmpty) {
+      throw Exception('You must provide at least one export data type');
+    }
+    try {
+      _loggingService.info(runtimeType, 'exportToJson: Building json...');
+      final bk = await _buildBackupModel(dataTypes);
+      const encoder = JsonEncoder.withIndent('  ');
+      return encoder.convert(bk.toJson());
+    } catch (e, s) {
+      _loggingService.error(runtimeType, 'exportToJson: Error creating json', e, s);
+      rethrow;
+    }
+  }
+
+  @override
+  Future<bool> importJson(String jsonString, List<AppBackupDataType> dataTypes) async {
+    if (dataTypes.isEmpty) {
+      throw Exception('You must provide at least one import data type');
+    }
+
+    final Map<String, dynamic> decoded;
+    try {
+      decoded = json.decode(jsonString) as Map<String, dynamic>;
+    } catch (e, s) {
+      _loggingService.error(runtimeType, 'importJson: Error decoding json', e, s);
+      return false;
+    }
+
+    try {
+      final bk = BackupModel.fromJson(decoded);
+      if (!canBackupBeRestored(bk.appVersion)) {
+        _loggingService.warning(runtimeType, 'importJson: Backup can not be restored (older/newer version)');
+        return false;
+      }
+      return await restoreBackup(bk, dataTypes);
+    } catch (e, s) {
+      _loggingService.error(runtimeType, 'importJson: Error restoring', e, s);
+      return false;
+    }
+  }
+
+  /// Собирает [BackupModel] из данных приложения (общая логика бэкапа/экспорта).
+  Future<BackupModel> _buildBackupModel(List<AppBackupDataType> dataTypes) async {
+    final deviceInfo = _deviceInfoService.deviceInfo;
+    var bk = BackupModel(
+      appVersion: _deviceInfoService.version,
+      resourceVersion: _settingsService.resourceVersion,
+      createdAt: DateTime.now(),
+      deviceInfo: deviceInfo,
+      dataTypes: dataTypes,
+    );
+    for (final type in dataTypes) {
+      switch (type) {
+        case AppBackupDataType.settings:
+          final settings = _settingsService.getDataForBackup();
+          bk = bk.copyWith(settings: settings);
+        case AppBackupDataType.inventory:
+          final inventory = _dataService.inventory.getDataForBackup();
+          bk = bk.copyWith(inventory: inventory);
+        case AppBackupDataType.calculatorAscMaterials:
+          final calcAscMat = _dataService.calculator.getDataForBackup();
+          bk = bk.copyWith(calculatorAscMaterials: calcAscMat);
+        case AppBackupDataType.tierList:
+          final tierList = _dataService.tierList.getDataForBackup();
+          bk = bk.copyWith(tierList: tierList);
+        case AppBackupDataType.customBuilds:
+          final customBuilds = _dataService.customBuilds.getDataForBackup();
+          bk = bk.copyWith(customBuilds: customBuilds);
+        case AppBackupDataType.gameCodes:
+          final gameCodes = _dataService.gameCodes.getDataForBackup();
+          bk = bk.copyWith(gameCodes: gameCodes);
+        case AppBackupDataType.notifications:
+          final notifications = _dataService.notifications.getDataForBackup();
+          bk = bk.copyWith(notifications: notifications);
+        case AppBackupDataType.wishSimulator:
+          final wishSimulator = await _dataService.wishSimulator.getDataForBackup();
+          bk = bk.copyWith(wishSimulator: wishSimulator);
+      }
+    }
+    return bk;
+  }
+
+  @override
   Future<List<BackupFileItemModel>> readBackups() async {
     final bks = <BackupFileItemModel>[];
     final dirPath = await _getBackupDir();
