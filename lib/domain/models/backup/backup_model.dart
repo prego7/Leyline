@@ -22,6 +22,7 @@ abstract class BackupModel with _$BackupModel {
     List<BackupGameCodeModel>? gameCodes,
     BackupNotificationsModel? notifications,
     BackupWishSimulatorModel? wishSimulator,
+    List<BackupTeamModel>? teams,
   }) = _BackupModel;
 
   factory BackupModel.fromJson(Map<String, dynamic> json) => _$BackupModelFromJson(json);

@@ -7,4 +7,5 @@ enum AppBackupDataType {
   gameCodes,
   notifications,
   wishSimulator,
+  teams,
 }

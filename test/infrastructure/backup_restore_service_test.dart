@@ -4,14 +4,14 @@ import 'dart:math';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mockito/mockito.dart';
 import 'package:path/path.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/backup_restore_service.dart';
-import 'package:shiori/domain/services/data_service.dart';
-import 'package:shiori/domain/services/notification_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
-import 'package:shiori/domain/wish_banner_constants.dart';
-import 'package:shiori/infrastructure/infrastructure.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/backup_restore_service.dart';
+import 'package:leyline/domain/services/data_service.dart';
+import 'package:leyline/domain/services/notification_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
+import 'package:leyline/domain/wish_banner_constants.dart';
+import 'package:leyline/infrastructure/infrastructure.dart';
 
 import '../common.dart';
 import '../mocks.mocks.dart';
@@ -321,6 +321,7 @@ void main() {
     for (int i = WishBannerConstants.minObtainableRarity; i < WishBannerConstants.maxObtainableRarity + 1; i++) i,
   ];
   final wishSimulatorRandom = Random();
+  final teamsData = <BackupTeamModel>[];
   final wishSimulatorData = BackupWishSimulatorModel(
     pullHistory: BannerItemType.values
         .map(
@@ -643,6 +644,10 @@ void main() {
           final wishSimulatorMock = MockWishSimulatorDataService();
           when(wishSimulatorMock.getDataForBackup()).thenAnswer((_) => Future.value(wishSimulatorData));
           when(dataService.wishSimulator).thenReturn(wishSimulatorMock);
+        case AppBackupDataType.teams:
+          final teamsMock = MockTeamsDataService();
+          when(teamsMock.getDataForBackup()).thenReturn(teamsData);
+          when(dataService.teams).thenReturn(teamsMock);
       }
     }
     return dataService;

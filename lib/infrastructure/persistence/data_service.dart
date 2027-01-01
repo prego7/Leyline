@@ -14,6 +14,7 @@ import 'package:leyline/domain/services/persistence/notifications_data_service.d
 import 'package:leyline/domain/services/persistence/telemetry_data_service.dart';
 import 'package:leyline/domain/services/persistence/tier_list_data_service.dart';
 import 'package:leyline/domain/services/persistence/wish_simulator_data_service.dart';
+import 'package:leyline/domain/services/persistence/teams_data_service.dart';
 import 'package:leyline/domain/services/resources_service.dart';
 import 'package:leyline/infrastructure/persistence/calculator_asc_materials_data_service.dart';
 import 'package:leyline/infrastructure/persistence/custom_builds_data_service.dart';
@@ -23,6 +24,7 @@ import 'package:leyline/infrastructure/persistence/notifications_data_service.da
 import 'package:leyline/infrastructure/persistence/telemetry_data_service.dart';
 import 'package:leyline/infrastructure/persistence/tier_list_data_service.dart';
 import 'package:leyline/infrastructure/persistence/wish_simulator_data_service.dart';
+import 'package:leyline/infrastructure/persistence/teams_data_service.dart';
 import 'package:synchronized/synchronized.dart';
 
 class DataServiceImpl implements DataService {
@@ -33,6 +35,7 @@ class DataServiceImpl implements DataService {
   final TierListDataService _tierList;
   final WishSimulatorDataService _wishSimulator;
   final TelemetryDataService _telemetry;
+  final TeamsDataService _teams;
 
   late final CalculatorAscMaterialsDataService _calculator;
 
@@ -64,6 +67,9 @@ class DataServiceImpl implements DataService {
   @override
   TelemetryDataService get telemetry => _telemetry;
 
+  @override
+  TeamsDataService get teams => _teams;
+
   DataServiceImpl(GenshinService genshinService, CalculatorAscMaterialsService calculatorService, ResourceService resourceService)
     : _inventory = InventoryDataServiceImpl(genshinService),
       _builds = CustomBuildsDataServiceImpl(genshinService, resourceService),
@@ -71,7 +77,8 @@ class DataServiceImpl implements DataService {
       _gameCodes = GameCodesDataServiceImpl(genshinService, resourceService),
       _tierList = TierListDataServiceImpl(genshinService, resourceService),
       _wishSimulator = WishSimulatorDataServiceImpl(),
-      _telemetry = TelemetryDataServiceImpl() {
+      _telemetry = TelemetryDataServiceImpl(),
+      _teams = TeamsDataServiceImpl() {
     _calculator = CalculatorAscMaterialsDataServiceImpl(genshinService, calculatorService, _inventory, resourceService);
   }
 
@@ -85,6 +92,7 @@ class DataServiceImpl implements DataService {
       _tierList.init(),
       _wishSimulator.init(),
       _telemetry.init(),
+      _teams.init(),
     ]);
   }
 
@@ -130,6 +138,7 @@ class DataServiceImpl implements DataService {
         _tierList.deleteThemAll(),
         _wishSimulator.deleteThemAll(),
         _telemetry.deleteThemAll(),
+        _teams.deleteThemAll(),
       ]);
     });
   }
@@ -185,5 +194,8 @@ class DataServiceImpl implements DataService {
     Hive.registerAdapter(CustomBuildTeamCharacterAdapter());
     //Telemetry
     Hive.registerAdapter(TelemetryAdapter());
+    //Teams
+    Hive.registerAdapter(TeamSlotAdapter());
+    Hive.registerAdapter(TeamAdapter());
   }
 }

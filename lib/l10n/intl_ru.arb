@@ -500,5 +500,6 @@
   "showMaterialUsage": "Show material usage",
   "version": "Версия",
   "reruns": "повторов",
-  "downloadSize": "Download size: {value}"
+  "downloadSize": "Download size: {value}",
+  "teams": "Отряды"
 }

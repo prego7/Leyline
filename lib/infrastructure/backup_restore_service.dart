@@ -92,6 +92,9 @@ class BackupRestoreServiceImpl implements BackupRestoreService {
           case AppBackupDataType.wishSimulator:
             final wishSimulator = await _dataService.wishSimulator.getDataForBackup();
             bk = bk.copyWith(wishSimulator: wishSimulator);
+          case AppBackupDataType.teams:
+            final teams = _dataService.teams.getDataForBackup();
+            bk = bk.copyWith(teams: teams);
         }
       }
 
@@ -195,6 +198,9 @@ class BackupRestoreServiceImpl implements BackupRestoreService {
         case AppBackupDataType.wishSimulator:
           final wishSimulator = await _dataService.wishSimulator.getDataForBackup();
           bk = bk.copyWith(wishSimulator: wishSimulator);
+        case AppBackupDataType.teams:
+          final teams = _dataService.teams.getDataForBackup();
+          bk = bk.copyWith(teams: teams);
       }
     }
     return bk;
@@ -283,6 +289,8 @@ class BackupRestoreServiceImpl implements BackupRestoreService {
             await _dataService.notifications.restoreFromBackup(bk.notifications!, serverResetTime);
           case AppBackupDataType.wishSimulator:
             await _dataService.wishSimulator.restoreFromBackup(bk.wishSimulator!);
+          case AppBackupDataType.teams:
+            await _dataService.teams.restoreFromBackup(bk.teams!);
         }
       }
       _loggingService.info(runtimeType, 'restoreBackup: Process completed');

@@ -632,6 +632,8 @@ extension I18nExtensions on S {
         return notifications;
       case AppBackupDataType.wishSimulator:
         return wishSimulator;
+      case AppBackupDataType.teams:
+        return teams;
     }
   }
 

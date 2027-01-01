@@ -9,6 +9,7 @@ import 'package:leyline/domain/services/persistence/notifications_data_service.d
 import 'package:leyline/domain/services/persistence/telemetry_data_service.dart';
 import 'package:leyline/domain/services/persistence/tier_list_data_service.dart';
 import 'package:leyline/domain/services/persistence/wish_simulator_data_service.dart';
+import 'package:leyline/domain/services/persistence/teams_data_service.dart';
 
 abstract class DataService {
   CalculatorAscMaterialsDataService get calculator;
@@ -26,6 +27,8 @@ abstract class DataService {
   WishSimulatorDataService get wishSimulator;
 
   TelemetryDataService get telemetry;
+
+  TeamsDataService get teams;
 
   Future<void> init({String dir = 'leyline_data'});
 
