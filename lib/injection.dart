@@ -155,6 +155,11 @@ class Injection {
     return CustomBuildsBloc(dataService);
   }
 
+  static TeamsBloc get teamsBloc {
+    final dataService = getIt<DataService>();
+    return TeamsBloc(dataService);
+  }
+
   static DonationsBloc get donationsBloc {
     final purchaseService = getIt<PurchaseService>();
     final networkService = getIt<NetworkService>();

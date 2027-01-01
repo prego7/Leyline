@@ -18,6 +18,7 @@ import 'package:leyline/presentation/home/widgets/sliver_main_title.dart';
 import 'package:leyline/presentation/home/widgets/sliver_today_ascension_materials.dart';
 import 'package:leyline/presentation/home/widgets/sliver_today_main_title.dart';
 import 'package:leyline/presentation/home/widgets/tierlist_card.dart';
+import 'package:leyline/presentation/home/widgets/teams_card.dart';
 import 'package:leyline/presentation/home/widgets/wish_simulator_card.dart';
 import 'package:leyline/presentation/shared/styles.dart';
 
@@ -65,7 +66,7 @@ class _HomePageState extends State<HomePage> with AutomaticKeepAliveClientMixin<
               child: ListView.builder(
                 physics: const BouncingScrollPhysics(),
                 scrollDirection: Axis.horizontal,
-                itemCount: 6,
+                itemCount: 7,
                 itemBuilder: (context, index) => _buildToolsSectionMenu(index),
               ),
             ),
@@ -129,6 +130,8 @@ class _HomePageState extends State<HomePage> with AutomaticKeepAliveClientMixin<
         return const ChartsCard(iconToTheLeft: true);
       case 5:
         return const TierListCard(iconToTheLeft: true);
+      case 6:
+        return const TeamsCard(iconToTheLeft: true);
       default:
         throw Exception('Invalid tool section');
     }

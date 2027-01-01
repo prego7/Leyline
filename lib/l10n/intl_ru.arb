@@ -501,5 +501,11 @@
   "version": "Версия",
   "reruns": "повторов",
   "downloadSize": "Download size: {value}",
-  "teams": "Отряды"
+  "teams": "Отряды",
+  "teamsDescription": "Управляй отрядами персонажей",
+  "noTeams": "Отрядов пока нет",
+  "createTeam": "Создать отряд",
+  "teamName": "Название отряда",
+  "constellation": "Созвездие",
+  "refinement": "Пробуждение"
 }

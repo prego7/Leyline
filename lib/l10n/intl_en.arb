@@ -501,5 +501,11 @@
   "version": "Version",
   "reruns": "Reruns",
   "downloadSize": "Download size: {value}",
-  "teams": "Teams"
+  "teams": "Teams",
+  "teamsDescription": "Manage your character teams",
+  "noTeams": "No teams yet",
+  "createTeam": "Create team",
+  "teamName": "Team name",
+  "constellation": "Constellation",
+  "refinement": "Refinement"
 }
