@@ -13,3 +13,4 @@ export 'package:leyline/infrastructure/purchase_service.dart';
 export 'package:leyline/infrastructure/resources_service.dart';
 export 'package:leyline/infrastructure/settings_service.dart';
 export 'package:leyline/infrastructure/telemetry_service.dart';
+export 'package:leyline/infrastructure/team_advisor_service.dart';

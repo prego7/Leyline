@@ -664,4 +664,20 @@ extension I18nExtensions on S {
       ItemType.material => material,
     };
   }
+
+  String translateElementReactionType(ElementReactionType type) {
+    return switch (type) {
+      ElementReactionType.vaporize => vaporize,
+      ElementReactionType.melt => melt,
+      ElementReactionType.overloaded => overloaded,
+      ElementReactionType.burning => burning,
+      ElementReactionType.frozen => freeze,
+      ElementReactionType.electroCharged => electroCharged,
+      ElementReactionType.bloom => bloom,
+      ElementReactionType.superconduct => superconduct,
+      ElementReactionType.aggravate => aggravate,
+      ElementReactionType.swirl => swirl,
+      ElementReactionType.crystallize => crystallize,
+    };
+  }
 }

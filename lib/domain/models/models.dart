@@ -86,6 +86,7 @@ export 'settings/app_settings.dart';
 export 'sorting/sort_result.dart';
 export 'sorting/sortable_item.dart';
 export 'tierlist/tierlist_row_model.dart';
+export 'team_suggestion_model.dart';
 export 'weapons/weapon_ascension_model.dart';
 export 'weapons/weapon_card_model.dart';
 export 'weapons/weapon_file_refinement_model.dart';

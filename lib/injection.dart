@@ -20,6 +20,7 @@ import 'package:leyline/domain/services/purchase_service.dart';
 import 'package:leyline/domain/services/resources_service.dart';
 import 'package:leyline/domain/services/settings_service.dart';
 import 'package:leyline/domain/services/telemetry_service.dart';
+import 'package:leyline/domain/services/team_advisor_service.dart';
 import 'package:leyline/infrastructure/infrastructure.dart';
 
 final GetIt getIt = GetIt.instance;
@@ -376,6 +377,7 @@ class Injection {
 
     getIt.registerLazySingleton<LocaleService>(() => LocaleServiceImpl(getIt<SettingsService>()));
     getIt.registerLazySingleton<GenshinService>(() => GenshinServiceImpl(getIt<ResourceService>(), getIt<LocaleService>()));
+    getIt.registerLazySingleton<TeamAdvisorService>(() => TeamAdvisorServiceImpl(getIt<GenshinService>()));
     getIt.registerLazySingleton<CalculatorAscMaterialsService>(
       () => CalculatorAscMaterialsServiceImpl(getIt<GenshinService>(), getIt<ResourceService>()),
     );

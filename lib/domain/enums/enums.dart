@@ -25,6 +25,7 @@ export 'character_skill_type.dart';
 export 'chart_type.dart';
 export 'day_type.dart';
 export 'element_type.dart';
+export 'element_reaction_type.dart';
 export 'end_drawer_item_type.dart';
 export 'expedition_time_type.dart';
 export 'furniture_crafting_time_type.dart';

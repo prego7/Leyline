@@ -7,6 +7,7 @@ import 'package:leyline/domain/services/genshin_service.dart';
 import 'package:leyline/generated/l10n.dart';
 import 'package:leyline/injection.dart';
 import 'package:leyline/presentation/shared/styles.dart';
+import 'package:leyline/presentation/teams/widgets/team_advisor_dialog.dart';
 import 'package:leyline/presentation/teams/widgets/team_slot_editor.dart';
 
 const int _maxSlots = 4;
@@ -42,6 +43,11 @@ class _TeamFormPageState extends State<TeamFormPage> {
       appBar: AppBar(
         title: Text(widget.team == null ? s.add : s.edit),
         actions: [
+          IconButton(
+            tooltip: s.advisorTitle,
+            icon: const Icon(Icons.lightbulb_outline),
+            onPressed: () => showTeamAdvisorDialog(context, _slots),
+          ),
           IconButton(
             tooltip: s.save,
             icon: const Icon(Icons.save_outlined),
