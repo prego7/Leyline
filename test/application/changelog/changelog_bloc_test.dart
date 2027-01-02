@@ -1,10 +1,10 @@
 import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mockito/mockito.dart';
-import 'package:shiori/application/changelog/changelog_bloc.dart';
-import 'package:shiori/domain/errors.dart';
-import 'package:shiori/domain/services/api_service.dart';
-import 'package:shiori/infrastructure/infrastructure.dart';
+import 'package:leyline/application/changelog/changelog_bloc.dart';
+import 'package:leyline/domain/errors.dart';
+import 'package:leyline/domain/services/api_service.dart';
+import 'package:leyline/infrastructure/infrastructure.dart';
 
 import '../../mocks.mocks.dart';
 

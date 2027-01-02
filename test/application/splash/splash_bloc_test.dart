@@ -1,13 +1,13 @@
 import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mockito/mockito.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/resources_service.dart';
-import 'package:shiori/domain/services/settings_service.dart';
-import 'package:shiori/env.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/resources_service.dart';
+import 'package:leyline/domain/services/settings_service.dart';
+import 'package:leyline/env.dart';
 
 import '../../common.dart';
 import '../../mocks.mocks.dart';

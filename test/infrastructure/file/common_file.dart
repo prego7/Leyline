@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/services/file/file_infrastructure.dart';
-import 'package:shiori/domain/services/resources_service.dart';
-import 'package:shiori/infrastructure/file/file_infrastructure.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/services/file/file_infrastructure.dart';
+import 'package:leyline/domain/services/resources_service.dart';
+import 'package:leyline/infrastructure/file/file_infrastructure.dart';
 
 import '../../common.dart';
 import '../../mocks.mocks.dart';

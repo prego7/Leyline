@@ -1,6 +1,6 @@
 import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shiori/application/bloc.dart';
+import 'package:leyline/application/bloc.dart';
 
 void main() {
   test('Initial state', () => expect(TierListFormBloc().state, const TierListFormState.loaded(name: '', isNameDirty: false, isNameValid: false), reason: 'Should match expected value (property=state)'));

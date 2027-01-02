@@ -1,5 +1,5 @@
 import 'package:mockito/mockito.dart';
-import 'package:shiori/domain/models/models.dart';
+import 'package:leyline/domain/models/models.dart';
 
 //sealed class cannot be instantiated by mockito, so we have to manually provide dummy values
 void provideDummyMocks() {

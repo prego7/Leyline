@@ -1,15 +1,15 @@
 import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mockito/mockito.dart';
-import 'package:shiori/application/bloc.dart';
-import 'package:shiori/domain/app_constants.dart';
-import 'package:shiori/domain/enums/enums.dart';
-import 'package:shiori/domain/models/models.dart';
-import 'package:shiori/domain/services/calculator_asc_materials_service.dart';
-import 'package:shiori/domain/services/data_service.dart';
-import 'package:shiori/domain/services/genshin_service.dart';
-import 'package:shiori/domain/services/resources_service.dart';
-import 'package:shiori/infrastructure/infrastructure.dart';
+import 'package:leyline/application/bloc.dart';
+import 'package:leyline/domain/app_constants.dart';
+import 'package:leyline/domain/enums/enums.dart';
+import 'package:leyline/domain/models/models.dart';
+import 'package:leyline/domain/services/calculator_asc_materials_service.dart';
+import 'package:leyline/domain/services/data_service.dart';
+import 'package:leyline/domain/services/genshin_service.dart';
+import 'package:leyline/domain/services/resources_service.dart';
+import 'package:leyline/infrastructure/infrastructure.dart';
 
 import '../../../common.dart';
 import '../../../dummy_mocks.dart';
