@@ -8,18 +8,20 @@ class Assets {
   static String weaponNormalSkillTypesPath = 'assets/weapon_normal_skill_types';
 
   static String noImageAvailablePath = '$otherImgsBasePath/na$imageFileExtension';
-  static String paimonImagePath = '$otherImgsBasePath/paimon$imageFileExtension';
+  // The bundled Shiori branding below is replaced with generated PNG
+  // placeholders (see scripts/make_placeholders.py), hence the .png suffix.
+  static String paimonImagePath = '$otherImgsBasePath/paimon.png';
   static String bagIconPath = '$otherImgsBasePath/bag$imageFileExtension';
   static String monsterIconPath = '$otherImgsBasePath/monster$imageFileExtension';
   static String cakeIconPath = '$otherImgsBasePath/cake$imageFileExtension';
   static String gachaIconPath = '$otherImgsBasePath/gacha$imageFileExtension';
   static String starCrystalIconPath = '$otherImgsBasePath/mark_wind_crystal$imageFileExtension';
   static String primogemIconPath = '$otherImgsBasePath/primogem$imageFileExtension';
-  static String wishBannerBackgroundImgPath = '$otherImgsBasePath/wish_banner_background$imageFileExtension';
-  static String wishBannerButtonBackgroundImgPath = '$otherImgsBasePath/wish_banner_button$imageFileExtension';
-  static String wishBannerStandardImgPath = '$otherImgsBasePath/wish_banner_standard$imageFileExtension';
-  static String wishBannerResultBackgroundImgPath = '$otherImgsBasePath/wish_banner_wish_result_background.webp';
-  static String wishBannerItemResultBackgroundImgPath = '$otherImgsBasePath/wish_banner_wish_result_item_background.webp';
+  static String wishBannerBackgroundImgPath = '$otherImgsBasePath/wish_banner_background.png';
+  static String wishBannerButtonBackgroundImgPath = '$otherImgsBasePath/wish_banner_button.png';
+  static String wishBannerStandardImgPath = '$otherImgsBasePath/wish_banner_standard.png';
+  static String wishBannerResultBackgroundImgPath = '$otherImgsBasePath/wish_banner_wish_result_background.png';
+  static String wishBannerItemResultBackgroundImgPath = '$otherImgsBasePath/wish_banner_wish_result_item_background.png';
 
   static String _getElementPath(String name) => '$elementsBasePath/$name';
 

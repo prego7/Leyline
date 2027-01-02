@@ -123,6 +123,40 @@ def make_banner(w, h):
     return encode_png(w, h, canvas)
 
 
+def make_inapp_mascot(w, h):
+    """Portrait placeholder for the splash-screen mascot (paimon)."""
+    canvas = new_canvas(w, h, BG)
+    cx = w / 2
+    # subtle diagonal accent near the bottom
+    band_h = max(4, int(h * 0.10))
+    for i in range(band_h):
+        fill_rect(canvas, w, h, int(w * 0.05), h - int(h * 0.16) + i, int(w * 0.95), h - int(h * 0.16) + i, CYAN, 40)
+    # head ring in the upper third
+    cy_head = h * 0.30
+    fill_ring(canvas, w, h, cx, cy_head, w * 0.30, w * 0.245, CYAN, 255)
+    fill_ring(canvas, w, h, cx, cy_head, w * 0.22, 0, CORE, 255)
+    # vertical axis as the body line
+    draw_axis(canvas, w, h, cx, h * 0.02, h * 0.98, w * 0.016, MAGENTA, 220)
+    # light core node as the belly
+    fill_ring(canvas, w, h, cx, h * 0.64, w * 0.11, 0, WHITE, 255)
+    return encode_png(w, h, canvas)
+
+
+def make_inapp_slot(w, h):
+    """Tall slot placeholder for a wish-result item card background."""
+    canvas = new_canvas(w, h, BG)
+    cx = w / 2
+    # faint vertical accent line
+    draw_axis(canvas, w, h, cx, h * 0.02, h * 0.98, max(1, w * 0.03), MAGENTA, 70)
+    # ring on the upper half
+    cy = h * 0.30
+    fill_ring(canvas, w, h, cx, cy, w * 0.34, w * 0.27, CYAN, 255)
+    fill_ring(canvas, w, h, cx, cy, w * 0.24, 0, CORE, 255)
+    # light core node below the ring
+    fill_ring(canvas, w, h, cx, h * 0.68, w * 0.16, 0, WHITE, 220)
+    return encode_png(w, h, canvas)
+
+
 def main():
     import os
     here = os.path.dirname(os.path.abspath(__file__))
@@ -132,6 +166,13 @@ def main():
         ('assets/icon/icon_ios.png', make_icon(1024)),
         ('assets/icon/icon_macos.png', make_icon(1024)),
         ('images/banner.png', make_banner(1024, 500)),
+        # In-app placeholders: Shiori branding shown inside the running app.
+        ('assets/others/paimon.png', make_inapp_mascot(298, 400)),
+        ('assets/others/wish_banner_background.png', make_banner(1796, 986)),
+        ('assets/others/wish_banner_button.png', make_banner(355, 88)),
+        ('assets/others/wish_banner_standard.png', make_banner(1037, 540)),
+        ('assets/others/wish_banner_wish_result_background.png', make_banner(1920, 1080)),
+        ('assets/others/wish_banner_wish_result_item_background.png', make_inapp_slot(142, 614)),
     ]
     for rel, data in out:
         p = os.path.join(root, rel)
