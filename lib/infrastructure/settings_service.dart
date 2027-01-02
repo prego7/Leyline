@@ -12,6 +12,7 @@ class SettingsServiceImpl extends SettingsService {
   final _appThemeKey = 'AppTheme';
   final _useDarkAmoledThemeKey = 'UseDarkAmoledTheme';
   final _accentColorKey = 'AccentColor';
+  final _colorSchemeKey = 'ColorScheme';
   final _appLanguageKey = 'AppLanguage';
   final _firstInstallKey = 'FirstInstall';
   final _showCharacterDetailsKey = 'ShowCharacterDetailsKey';
@@ -51,6 +52,20 @@ class SettingsServiceImpl extends SettingsService {
 
   @override
   set accentColor(AppAccentColorType accentColor) => _prefs.setInt(_accentColorKey, accentColor.index);
+
+  @override
+  AppColorSchemeType get colorScheme {
+    final index = _prefs.getInt(_colorSchemeKey);
+    // Old data safety: fall back to the classic scheme when the setting is
+    // absent (e.g. on the first run after upgrading from a version without it).
+    if (index == null || index < 0 || index >= AppColorSchemeType.values.length) {
+      return AppColorSchemeType.classic;
+    }
+    return AppColorSchemeType.values[index];
+  }
+
+  @override
+  set colorScheme(AppColorSchemeType colorScheme) => _prefs.setInt(_colorSchemeKey, colorScheme.index);
 
   @override
   AppLanguageType get language => AppLanguageType.values[_prefs.getInt(_appLanguageKey)!];
@@ -156,6 +171,7 @@ class SettingsServiceImpl extends SettingsService {
         appTheme: appTheme,
         useDarkAmoled: useDarkAmoledTheme,
         accentColor: accentColor,
+        colorScheme: colorScheme,
         appLanguage: language,
         showCharacterDetails: showCharacterDetails,
         showWeaponDetails: showWeaponDetails,
@@ -198,6 +214,11 @@ class SettingsServiceImpl extends SettingsService {
     if (_prefs.get(_accentColorKey) == null) {
       _logger.info(runtimeType, 'Setting default red accent color');
       accentColor = AppAccentColorType.red;
+    }
+
+    if (_prefs.get(_colorSchemeKey) == null) {
+      _logger.info(runtimeType, 'Setting default classic color scheme');
+      colorScheme = AppColorSchemeType.classic;
     }
 
     if (_prefs.get(_appLanguageKey) == null) {
@@ -255,6 +276,7 @@ class SettingsServiceImpl extends SettingsService {
       appTheme: settings.appTheme,
       useDarkAmoled: settings.useDarkAmoled,
       accentColor: settings.accentColor,
+      colorScheme: settings.colorScheme,
       appLanguage: settings.appLanguage,
       showCharacterDetails: settings.showCharacterDetails,
       showWeaponDetails: settings.showWeaponDetails,
@@ -277,6 +299,9 @@ class SettingsServiceImpl extends SettingsService {
     if (settings.accentColor != null) {
       accentColor = settings.accentColor!;
     }
+    // Non-nullable with a @Default: old backups parse to `classic`, which is
+    // also the correct value to restore for backups created before this feature.
+    colorScheme = settings.colorScheme;
     if (settings.appLanguage != null) {
       language = settings.appLanguage!;
     }
@@ -306,6 +331,7 @@ class SettingsServiceImpl extends SettingsService {
     appTheme = AppThemeType.light;
     useDarkAmoledTheme = false;
     accentColor = AppAccentColorType.red;
+    colorScheme = AppColorSchemeType.classic;
     showCharacterDetails = true;
     showWeaponDetails = true;
     serverResetTime = AppServerResetTimeType.northAmerica;

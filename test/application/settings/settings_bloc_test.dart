@@ -24,6 +24,7 @@ void main() {
     appTheme: AppThemeType.dark,
     useDarkAmoled: true,
     accentColor: AppAccentColorType.blue,
+    colorScheme: AppColorSchemeType.classic,
     appLanguage: AppLanguageType.spanish,
     showCharacterDetails: true,
     showWeaponDetails: false,
@@ -42,6 +43,7 @@ void main() {
     when(settingsService.appSettings).thenReturn(settings);
     when(settingsService.appTheme).thenReturn(settings.appTheme);
     when(settingsService.accentColor).thenReturn(settings.accentColor);
+    when(settingsService.colorScheme).thenReturn(settings.colorScheme);
     when(settingsService.useDarkAmoledTheme).thenReturn(settings.useDarkAmoled);
     when(settingsService.language).thenReturn(settings.appLanguage);
     when(settingsService.showCharacterDetails).thenReturn(settings.showCharacterDetails);
@@ -87,6 +89,7 @@ void main() {
         currentTheme: defaultSettings.appTheme,
         useDarkAmoledTheme: defaultSettings.useDarkAmoled,
         currentAccentColor: defaultSettings.accentColor,
+        currentColorScheme: defaultSettings.colorScheme,
         currentLanguage: defaultSettings.appLanguage,
         appVersion: appVersion,
         showCharacterDetails: defaultSettings.showCharacterDetails,
@@ -111,6 +114,7 @@ void main() {
       ..add(const SettingsEvent.themeChanged(newValue: AppThemeType.light))
       ..add(const SettingsEvent.useDarkAmoledTheme(newValue: false))
       ..add(const SettingsEvent.accentColorChanged(newValue: AppAccentColorType.cyan))
+      ..add(const SettingsEvent.colorSchemeChanged(newValue: AppColorSchemeType.gruvbox))
       ..add(const SettingsEvent.languageChanged(newValue: AppLanguageType.russian))
       ..add(SettingsEvent.showCharacterDetailsChanged(newValue: !defaultSettings.showCharacterDetails))
       ..add(SettingsEvent.showWeaponDetailsChanged(newValue: !defaultSettings.showWeaponDetails))
@@ -119,12 +123,13 @@ void main() {
       ..add(SettingsEvent.useOfficialMapChanged(newValue: !defaultSettings.useOfficialMap))
       ..add(SettingsEvent.useTwentyFourHoursFormatChanged(newValue: !defaultSettings.useTwentyFourHoursFormat))
       ..add(SettingsEvent.checkForUpdatesOnStartupChanged(newValue: !defaultSettings.checkForUpdatesOnStartup)),
-    skip: 11,
+    skip: 12,
     expect: () => [
       SettingsState.loaded(
         currentTheme: AppThemeType.light,
         useDarkAmoledTheme: false,
         currentAccentColor: AppAccentColorType.cyan,
+        currentColorScheme: AppColorSchemeType.gruvbox,
         currentLanguage: AppLanguageType.russian,
         appVersion: appVersion,
         showCharacterDetails: !defaultSettings.showCharacterDetails,

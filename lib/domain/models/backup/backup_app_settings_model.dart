@@ -10,6 +10,7 @@ abstract class BackupAppSettingsModel with _$BackupAppSettingsModel {
     AppThemeType? appTheme,
     bool? useDarkAmoled,
     AppAccentColorType? accentColor,
+    @Default(AppColorSchemeType.classic) AppColorSchemeType colorScheme,
     AppLanguageType? appLanguage,
     bool? showCharacterDetails,
     bool? showWeaponDetails,

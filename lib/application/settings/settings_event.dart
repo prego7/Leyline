@@ -16,6 +16,10 @@ sealed class SettingsEvent with _$SettingsEvent {
     required AppAccentColorType newValue,
   }) = SettingsEventAccentColorChanged;
 
+  const factory SettingsEvent.colorSchemeChanged({
+    required AppColorSchemeType newValue,
+  }) = SettingsEventColorSchemeChanged;
+
   const factory SettingsEvent.languageChanged({
     required AppLanguageType newValue,
   }) = SettingsEventLanguageChanged;

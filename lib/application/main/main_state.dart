@@ -12,6 +12,7 @@ sealed class MainState with _$MainState {
     required AppThemeType theme,
     required bool useDarkAmoledTheme,
     required AppAccentColorType accentColor,
+    required AppColorSchemeType colorScheme,
     required LanguageModel language,
     required bool initialized,
     required bool firstInstall,

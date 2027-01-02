@@ -13,6 +13,9 @@ abstract class SettingsService {
   AppAccentColorType get accentColor;
   set accentColor(AppAccentColorType accentColor);
 
+  AppColorSchemeType get colorScheme;
+  set colorScheme(AppColorSchemeType colorScheme);
+
   AppLanguageType get language;
   set language(AppLanguageType lang);
 

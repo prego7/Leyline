@@ -8,6 +8,7 @@ import 'package:leyline/application/bloc.dart';
 import 'package:leyline/domain/enums/enums.dart';
 import 'package:leyline/generated/l10n.dart';
 import 'package:leyline/presentation/main_tab_page.dart';
+import 'package:leyline/presentation/shared/extensions/app_color_scheme_type_extensions.dart';
 import 'package:leyline/presentation/shared/extensions/app_theme_type_extensions.dart';
 import 'package:leyline/presentation/splash/splash_page.dart';
 
@@ -29,7 +30,9 @@ class AppWidget extends StatelessWidget {
             final locale = Locale(state.language.code, state.language.countryCode);
             return MaterialApp(
               title: state.appTitle,
-              theme: state.accentColor.getThemeData(state.theme, state.useDarkAmoledTheme),
+              theme: state.colorScheme == AppColorSchemeType.classic
+                  ? state.accentColor.getThemeData(state.theme, state.useDarkAmoledTheme)
+                  : state.colorScheme.getThemeData(useDarkAmoledTheme: state.useDarkAmoledTheme),
               //AnnotatedRegion is needed on ios
               home: AnnotatedRegion(
                 value: state.theme == AppThemeType.dark ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark,

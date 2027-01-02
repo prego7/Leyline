@@ -6,6 +6,7 @@ import 'package:responsive_builder/responsive_builder.dart';
 import 'package:leyline/generated/l10n.dart';
 import 'package:leyline/presentation/settings/widgets/about_settings_card.dart';
 import 'package:leyline/presentation/settings/widgets/accent_color_settings_card.dart';
+import 'package:leyline/presentation/settings/widgets/color_scheme_settings_card.dart';
 import 'package:leyline/presentation/settings/widgets/credits_settings_card.dart';
 import 'package:leyline/presentation/settings/widgets/export_import_settings_card.dart';
 import 'package:leyline/presentation/settings/widgets/language_settings_card.dart';
@@ -44,6 +45,7 @@ class _MobileLayout extends StatelessWidget {
       children: [
         ThemeSettingsCard(showDonationUI: showDonationUI),
         AccentColorSettingsCard(),
+        const ColorSchemeSettingsCard(),
         LanguageSettingsCard(),
         const ExportImportSettingsCard(),
         OtherSettings(),
@@ -73,6 +75,7 @@ class _DesktopTabletLayout extends StatelessWidget {
                 children: [
                   ThemeSettingsCard(showDonationUI: showDonationUI),
                   AccentColorSettingsCard(),
+                  const ColorSchemeSettingsCard(),
                   LanguageSettingsCard(),
                   const ExportImportSettingsCard(),
                   AboutSettingsCard(showDonationUI: showDonationUI),

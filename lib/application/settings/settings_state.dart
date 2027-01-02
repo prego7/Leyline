@@ -8,6 +8,7 @@ sealed class SettingsState with _$SettingsState {
     required AppThemeType currentTheme,
     required bool useDarkAmoledTheme,
     required AppAccentColorType currentAccentColor,
+    required AppColorSchemeType currentColorScheme,
     required AppLanguageType currentLanguage,
     required String appVersion,
     required bool showCharacterDetails,

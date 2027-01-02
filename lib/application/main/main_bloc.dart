@@ -71,11 +71,13 @@ class MainBloc extends Bloc<MainEvent, MainState> {
       case MainEventInit():
         emit(await _init(init: true, updateResult: event.updateResultType));
       case MainEventThemeChanged():
-        emit(await _loadThemeData(event.newValue, _settingsService.accentColor));
+        emit(await _loadThemeData(event.newValue, _settingsService.accentColor, _settingsService.colorScheme));
       case MainEventUseDarkAmoledThemeChanged():
-        emit(await _loadThemeData(_settingsService.appTheme, _settingsService.accentColor));
+        emit(await _loadThemeData(_settingsService.appTheme, _settingsService.accentColor, _settingsService.colorScheme));
       case MainEventAccentColorChanged():
-        emit(await _loadThemeData(_settingsService.appTheme, event.newValue));
+        emit(await _loadThemeData(_settingsService.appTheme, event.newValue, _settingsService.colorScheme));
+      case MainEventColorSchemeChanged():
+        emit(await _loadThemeData(_settingsService.appTheme, _settingsService.accentColor, event.newValue));
       case MainEventLanguageChanged():
         emit(await _init(languageChanged: true));
       case MainEventRestart():
@@ -117,7 +119,7 @@ class MainBloc extends Bloc<MainEvent, MainState> {
     _subscriptions.addAll(await _notificationService.initPushNotifications());
     await _registerDeviceToken(languageChanged);
 
-    final state = _loadThemeData(settings.appTheme, settings.accentColor, updateResult: updateResult);
+    final state = _loadThemeData(settings.appTheme, settings.accentColor, settings.colorScheme, updateResult: updateResult);
 
     if (init) {
       await Future.delayed(const Duration(milliseconds: 250));
@@ -128,7 +130,8 @@ class MainBloc extends Bloc<MainEvent, MainState> {
 
   Future<MainState> _loadThemeData(
     AppThemeType theme,
-    AppAccentColorType accentColor, {
+    AppAccentColorType accentColor,
+    AppColorSchemeType colorScheme, {
     bool isInitialized = true,
     AppResourceUpdateResultType? updateResult,
   }) async {
@@ -142,6 +145,7 @@ class MainBloc extends Bloc<MainEvent, MainState> {
     return MainState.loaded(
       appTitle: _deviceInfoService.appName,
       accentColor: accentColor,
+      colorScheme: colorScheme,
       language: _localeService.getLocaleWithoutLang(),
       initialized: isInitialized,
       theme: theme,

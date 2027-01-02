@@ -12,6 +12,33 @@ extension I18nExtensions on S {
     }
   }
 
+  String translateAppColorSchemeType(AppColorSchemeType scheme) {
+    switch (scheme) {
+      case AppColorSchemeType.classic:
+        return colorSchemeClassic;
+      case AppColorSchemeType.gruvbox:
+        return colorSchemeGruvbox;
+      case AppColorSchemeType.dracula:
+        return colorSchemeDracula;
+      case AppColorSchemeType.nord:
+        return colorSchemeNord;
+      case AppColorSchemeType.solarized:
+        return colorSchemeSolarized;
+      case AppColorSchemeType.oneDark:
+        return colorSchemeOneDark;
+      case AppColorSchemeType.tokyoNight:
+        return colorSchemeTokyoNight;
+      case AppColorSchemeType.catppuccin:
+        return colorSchemeCatppuccin;
+      case AppColorSchemeType.monokai:
+        return colorSchemeMonokai;
+      case AppColorSchemeType.ayu:
+        return colorSchemeAyu;
+      case AppColorSchemeType.cyberpunk:
+        return colorSchemeCyberpunk;
+    }
+  }
+
   String translateAppLanguageType(AppLanguageType lang) {
     switch (lang) {
       case AppLanguageType.english:

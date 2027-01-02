@@ -11,6 +11,7 @@ abstract class AppSettings with _$AppSettings {
     required AppThemeType appTheme,
     required bool useDarkAmoled,
     required AppAccentColorType accentColor,
+    required AppColorSchemeType colorScheme,
     required AppLanguageType appLanguage,
     required bool showCharacterDetails,
     required bool showWeaponDetails,

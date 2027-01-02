@@ -26,11 +26,13 @@ void main() {
   const defaultLang = AppLanguageType.english;
   const defaultTheme = AppThemeType.dark;
   const defaultAccentColor = AppAccentColorType.red;
+  const defaultColorScheme = AppColorSchemeType.classic;
   const noResourcesHaveBeenDownloaded = false;
   final defaultAppSettings = AppSettings(
     appTheme: defaultTheme,
     useDarkAmoled: false,
     accentColor: defaultAccentColor,
+    colorScheme: defaultColorScheme,
     appLanguage: defaultLang,
     showCharacterDetails: true,
     showWeaponDetails: true,
@@ -92,6 +94,7 @@ void main() {
     when(settingsService.appTheme).thenReturn(settings.appTheme);
     when(settingsService.useDarkAmoledTheme).thenReturn(settings.useDarkAmoled);
     when(settingsService.accentColor).thenReturn(settings.accentColor);
+    when(settingsService.colorScheme).thenReturn(settings.colorScheme);
     when(settingsService.isFirstInstall).thenReturn(settings.isFirstInstall);
     when(settingsService.noResourcesHasBeenDownloaded).thenReturn(noResourcesHaveBeenDownloaded);
     when(settingsService.appSettings).thenReturn(settings);
@@ -139,6 +142,7 @@ void main() {
           theme: defaultTheme,
           useDarkAmoledTheme: false,
           accentColor: defaultAccentColor,
+          colorScheme: defaultAppSettings.colorScheme,
           language: languagesMap.entries.firstWhere((kvp) => kvp.key == defaultLang).value,
           initialized: true,
           firstInstall: defaultAppSettings.isFirstInstall,
@@ -162,6 +166,7 @@ void main() {
           theme: AppThemeType.light,
           useDarkAmoledTheme: false,
           accentColor: defaultAppSettings.accentColor,
+          colorScheme: defaultAppSettings.colorScheme,
           language: languagesMap.entries.firstWhere((kvp) => kvp.key == defaultLang).value,
           initialized: true,
           firstInstall: defaultAppSettings.isFirstInstall,
@@ -183,6 +188,29 @@ void main() {
           theme: defaultAppSettings.appTheme,
           useDarkAmoledTheme: false,
           accentColor: AppAccentColorType.blueGrey,
+          colorScheme: defaultAppSettings.colorScheme,
+          language: languagesMap.entries.firstWhere((kvp) => kvp.key == defaultLang).value,
+          initialized: true,
+          firstInstall: defaultAppSettings.isFirstInstall,
+          versionChanged: false,
+        ),
+      ],
+    );
+
+    blocTest<MainBloc, MainState>(
+      'updates the color scheme in the state',
+      build: () => getBloc(),
+      act: (bloc) => bloc
+        ..add(const MainEvent.init(updateResultType: null))
+        ..add(const MainEvent.colorSchemeChanged(newValue: AppColorSchemeType.dracula)),
+      skip: 1,
+      expect: () => [
+        MainState.loaded(
+          appTitle: defaultAppName,
+          theme: defaultAppSettings.appTheme,
+          useDarkAmoledTheme: false,
+          accentColor: defaultAppSettings.accentColor,
+          colorScheme: AppColorSchemeType.dracula,
           language: languagesMap.entries.firstWhere((kvp) => kvp.key == defaultLang).value,
           initialized: true,
           firstInstall: defaultAppSettings.isFirstInstall,
@@ -201,6 +229,7 @@ void main() {
           theme: defaultAppSettings.appTheme,
           useDarkAmoledTheme: true,
           accentColor: defaultAccentColor,
+          colorScheme: defaultAppSettings.colorScheme,
           language: languagesMap.entries.firstWhere((kvp) => kvp.key == defaultLang).value,
           initialized: true,
           firstInstall: defaultAppSettings.isFirstInstall,
@@ -223,6 +252,7 @@ void main() {
           theme: defaultAppSettings.appTheme,
           useDarkAmoledTheme: false,
           accentColor: defaultAppSettings.accentColor,
+          colorScheme: defaultAppSettings.colorScheme,
           language: languagesMap.entries.firstWhere((kvp) => kvp.key == AppLanguageType.russian).value,
           initialized: true,
           firstInstall: defaultAppSettings.isFirstInstall,

@@ -18,6 +18,10 @@ sealed class MainEvent with _$MainEvent {
     required AppAccentColorType newValue,
   }) = MainEventAccentColorChanged;
 
+  const factory MainEvent.colorSchemeChanged({
+    required AppColorSchemeType newValue,
+  }) = MainEventColorSchemeChanged;
+
   const factory MainEvent.languageChanged({
     required AppLanguageType newValue,
   }) = MainEventLanguageChanged;

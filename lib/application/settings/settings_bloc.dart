@@ -43,6 +43,7 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
             currentTheme: settings.appTheme,
             useDarkAmoledTheme: settings.useDarkAmoled,
             currentAccentColor: settings.accentColor,
+            currentColorScheme: settings.colorScheme,
             currentLanguage: settings.appLanguage,
             appVersion: _deviceInfoService.versionWithBuildNumber,
             showCharacterDetails: settings.showCharacterDetails,
@@ -81,6 +82,14 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
         _settingsService.accentColor = event.newValue;
         _mainBloc.add(MainEvent.accentColorChanged(newValue: event.newValue));
         emit(currentState.copyWith.call(currentAccentColor: event.newValue));
+      case SettingsEventColorSchemeChanged():
+        if (event.newValue == _settingsService.colorScheme) {
+          emit(currentState);
+          return;
+        }
+        _settingsService.colorScheme = event.newValue;
+        _mainBloc.add(MainEvent.colorSchemeChanged(newValue: event.newValue));
+        emit(currentState.copyWith.call(currentColorScheme: event.newValue));
       case SettingsEventLanguageChanged():
         if (event.newValue == _settingsService.language) {
           emit(currentState);
