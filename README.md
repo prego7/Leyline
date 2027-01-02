@@ -61,7 +61,9 @@ LEYLINE_DATASET_DIR=$PWD/dataset ./build/linux/x64/release/bundle/leyline
 ```
 
 > The dataset is versioned separately (not in git) — see [dataset](./dataset/README.md) for details
-> and the schema patches applied by `scripts/fetch_dataset.sh`.
+> and the schema patches applied by `scripts/fetch_dataset.sh`. **The dataset is intended for
+> testing/verification only** and is not meant for distribution — delete it after checking or
+> recreate it with `scripts/fetch_dataset.sh`.
 
 ## Placeholders
 
