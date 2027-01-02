@@ -14,7 +14,7 @@ import 'package:leyline/presentation/shared/styles.dart';
 import 'package:leyline/presentation/teams/team_form_page.dart';
 import 'package:leyline/presentation/teams/widgets/team_card.dart';
 
-/// Экран «Отряды»: список команд персонажей.
+/// "Teams" screen: a list of character teams.
 class TeamsPage extends StatelessWidget {
   const TeamsPage({super.key});
 
@@ -63,7 +63,7 @@ class _TeamsPageViewState extends State<_TeamsPageView> with SingleTickerProvide
           if (teams.isEmpty) {
             return NothingFoundColumn(msg: s.noTeams);
           }
-          // Резолвим имена/иконки персонажей один раз для всех карточек.
+          // Resolve character names/icons once for all cards.
           final genshin = getIt<GenshinService>();
           final charactersByKey = <String, CharacterCardModel>{
             for (final c in genshin.characters.getCharactersForCard()) c.key: c,

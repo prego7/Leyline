@@ -3,8 +3,8 @@ import 'package:leyline/domain/models/entities/base_entity.dart';
 
 part 'team.g.dart';
 
-/// Слот отряда: персонаж + его прогрессия (оружие/артефакты/уровни).
-/// Вложенный объект (хранится внутри [Team]).
+/// A team slot: a character plus their progression (weapon/artifacts/levels).
+/// Nested object (stored inside [Team]).
 @HiveType(typeId: 26)
 class TeamSlot extends HiveObject {
   @HiveField(0)
@@ -28,19 +28,19 @@ class TeamSlot extends HiveObject {
   @HiveField(6)
   int elementalBurstLevel;
 
-  /// ключ оружия (пустая строка = нет)
+  /// Weapon key (empty string = none).
   @HiveField(7)
   String weaponKey;
 
-  /// уровень оружия (0 = 1/20)
+  /// Weapon level (0 = 1/20).
   @HiveField(8)
   int weaponLevel;
 
-  /// refinement оружия (0..5)
+  /// Weapon refinement (0..5).
   @HiveField(9)
   int weaponRefinement;
 
-  /// keys артефактов (5, пустая строка = слот пустой)
+  /// Artifact keys (5; empty string = empty slot).
   @HiveField(10)
   List<String> artifactKeys;
 
@@ -59,7 +59,7 @@ class TeamSlot extends HiveObject {
   });
 }
 
-/// Отряд: название + до 4 слотов персонажей с прогрессией.
+/// A team: a name plus up to 4 character slots with progression.
 @HiveType(typeId: 27)
 class Team extends BaseEntity {
   @HiveField(0)

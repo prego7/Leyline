@@ -96,8 +96,8 @@ class DeviceInfoServiceImpl implements DeviceInfoService {
     _ensureValidVersion();
   }
 
-  /// Гарантирует, что `_version` — корректная семантическая версия x.y.z.
-  /// Нужно для десктопных платформ, где PackageInfo может вернуть пустую/N/A.
+  /// Ensures `_version` is a valid semantic x.y.z version. Needed on desktop
+  /// platforms where PackageInfo may return an empty/N/A value.
   void _ensureValidVersion() {
     final semver = RegExp(r'^\d+\.\d+\.\d+');
     if (_version.isNullEmptyOrWhitespace || !semver.hasMatch(_version)) {

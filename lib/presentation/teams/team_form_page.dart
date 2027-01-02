@@ -12,7 +12,7 @@ import 'package:leyline/presentation/teams/widgets/team_slot_editor.dart';
 
 const int _maxSlots = 4;
 
-/// Конструктор отряда: название + до 4 персонажей с прокачкой.
+/// Team constructor: a name plus up to 4 characters with progression.
 class TeamFormPage extends StatefulWidget {
   final Team? team;
 
@@ -116,7 +116,7 @@ class _TeamFormPageState extends State<TeamFormPage> {
   }
 
   TeamSlot _normalizeIndex(TeamSlot slot) {
-    // Переиндексируем слоты, чтобы после удаления индексы шли по порядку.
+    // Re-index slots so indexes stay sequential after a removal.
     final idx = _slots.indexOf(slot);
     if (slot.index == idx) {
       return slot;

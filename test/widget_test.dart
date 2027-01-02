@@ -1,6 +1,6 @@
-// Минимальный smoke-тест для форка Leyline.
-// Полный запуск приложения требует DI/ресурсов/сети и покрыт
-// юнит/интеграционными тестами в папках test/ и integration_test/.
+// Minimal smoke test for the Leyline fork.
+// A full app run requires DI/resources/network and is covered by the unit and
+// integration tests under test/ and integration_test/.
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 

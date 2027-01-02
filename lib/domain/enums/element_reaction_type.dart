@@ -1,4 +1,4 @@
-/// Элементальные реакции (доступные в отряде по парам стихий).
+/// Elemental reactions (available in a team based on element pairs).
 enum ElementReactionType {
   vaporize,
   melt,

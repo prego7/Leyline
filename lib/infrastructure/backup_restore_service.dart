@@ -162,7 +162,7 @@ class BackupRestoreServiceImpl implements BackupRestoreService {
     }
   }
 
-  /// Собирает [BackupModel] из данных приложения (общая логика бэкапа/экспорта).
+  /// Builds a [BackupModel] from app data (shared backup/export logic).
   Future<BackupModel> _buildBackupModel(List<AppBackupDataType> dataTypes) async {
     final deviceInfo = _deviceInfoService.deviceInfo;
     var bk = BackupModel(

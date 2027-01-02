@@ -8,7 +8,7 @@ import 'package:leyline/generated/l10n.dart';
 import 'package:leyline/injection.dart';
 import 'package:leyline/presentation/shared/extensions/i18n_extensions.dart';
 
-/// Показывает детерминированный анализ отряда (резонансы, реакции, роли).
+/// Shows the deterministic team analysis (resonances, reactions, roles).
 Future<void> showTeamAdvisorDialog(BuildContext context, List<TeamSlot> slots) {
   final s = S.of(context);
   final suggestion = getIt<TeamAdvisorService>().suggest(slots);

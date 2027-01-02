@@ -4,10 +4,10 @@ import 'package:leyline/domain/models/models.dart';
 abstract class BackupRestoreService {
   Future<BackupOperationResultModel> createBackup(List<AppBackupDataType> dataTypes);
 
-  /// Экспортирует данные в читаемый JSON (для переноса между инстансами).
+  /// Exports data as human-readable JSON (for transfer between instances).
   Future<String> exportToJson(List<AppBackupDataType> dataTypes);
 
-  /// Импортирует данные из JSON (валидация версии + восстановление).
+  /// Imports data from JSON (version validation + restore).
   Future<bool> importJson(String jsonString, List<AppBackupDataType> dataTypes);
 
   Future<List<BackupFileItemModel>> readBackups();

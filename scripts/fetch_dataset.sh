@@ -1,32 +1,31 @@
 #!/usr/bin/env bash
 # -----------------------------------------------------------------------------
-# Скачивает официальный датасет Shiori (wwwroot из server.zip) и подготавливает
-# его для оффлайн-режима Leyline (папка ./dataset).
+# Downloads the official Shiori dataset (wwwroot from server.zip) and prepares
+# it for Leyline's offline mode (folder ./dataset).
 #
-# Зачем: приложение изначально получает игровые данные (персонажи, оружие и т.д.)
-# с ресурс-сервера оригинала (метод описан в README авторского проекта). Для
-# оффлайн-работы форка этот скрипт раскладывает те же данные в отдельную папку.
+# Why: the app originally receives game data (characters, weapons, etc.) from
+# the upstream resource server (the method is described in the upstream README).
+# For the offline fork, this script unpacks the same data into a local folder.
 #
-# Запуск:
+# Usage:
 #   bash scripts/fetch_dataset.sh
-# Использование папки приложением (Linux):
+# Using the folder from the app (Linux):
 #   LEYLINE_DATASET_DIR=$PWD/dataset ./build/linux/x64/debug/bundle/leyline
 #
-# ⚠️ ВАЖНО: датасет предназначен ТОЛЬКО для проверки (тестирования
-# оффлайн-режима) и не предназначен для распространения. Папка ./dataset
-# не входит в репозиторий форка — после проверки её можно удалить и
-# воссоздать заново этим скриптом.
+# NOTE: the dataset is intended for TESTING/VERIFICATION only and is not meant
+# for distribution. The ./dataset folder is not part of the repository — you
+# can delete it after checking and recreate it with this script.
 # -----------------------------------------------------------------------------
 set -euo pipefail
 
-# Печатаем предупреждение о назначении датасета
-echo "⚠️  ВНИМАНИЕ: датасет предназначен ТОЛЬКО для проверки оффлайн-режима."
+# Warn about the dataset purpose
+echo "NOTE: the dataset is intended for testing/verification of the offline mode only."
 
 URL="https://github.com/Wolfteam/Shiori/releases/download/1.6.7%2B113/server.zip"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
-echo "Скачиваю датасет: $URL"
+echo "Downloading dataset: $URL"
 curl -L --retry 3 -o "$TMP/server.zip" "$URL"
 
 python3 - "$TMP/server.zip" <<'PY'
@@ -48,11 +47,11 @@ for name in zf.namelist():
     with zf.open(name) as src, open(dest, "wb") as out:
         out.write(src.read())
 
-# --- Патчи схемы -----------------------------------------------------------
-# Данные релиза 1.6.7+113 старше схемы кода (1.8.18): добавляем поля,
-# обязательные в текущих моделях, которых в старом датасете нет.
+# --- Schema patches ---------------------------------------------------------
+# Release 1.6.7+113 data is older than the code schema (1.8.18): add the fields
+# required by the current models but missing from the old dataset.
 
-# banner history: модель требует imageFilename
+# banner history: the model requires imageFilename
 p = "dataset/db/banners_history.json"
 d = json.load(open(p, encoding="utf-8-sig"))
 for b in d.get("banners", []):
@@ -60,7 +59,7 @@ for b in d.get("banners", []):
         b["imageFilename"] = ((b.get("itemKeys") or ["unknown"])[0]) + ".webp"
 json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False)
 
-# characters: модель требует iconImage
+# characters: the model requires iconImage
 p = "dataset/db/characters.json"
 d = json.load(open(p, encoding="utf-8-sig"))
 for ch in d.get("characters", []):
@@ -68,17 +67,18 @@ for ch in d.get("characters", []):
         ch["iconImage"] = ch.get("image", "")
 json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False)
 
-# characters_icon: заполняем иконками персонажей из characters/
+# characters_icon: populated with character icons from characters/
 shutil.rmtree("dataset/characters_icon", ignore_errors=True)
 os.makedirs("dataset/characters_icon", exist_ok=True)
 for f in glob.glob("dataset/characters/*.webp"):
     shutil.copy(f, "dataset/characters_icon/")
 
-print("Датасет готов. Файлов: %d, размер: %.1f MB"
+print("Dataset ready. Files: %d, size: %.1f MB"
       % (len([f for f in glob.glob('dataset/**/*', recursive=True) if os.path.isfile(f)]),
          sum(os.path.getsize(f) for f in glob.glob('dataset/**/*', recursive=True) if os.path.isfile(f)) / 1e6))
 PY
 
 echo
-echo "Запуск приложения в оффлайн-режиме:"
+echo
+echo "Running the app in offline mode:"
 echo "  LEYLINE_DATASET_DIR=$PWD/dataset ./build/linux/x64/debug/bundle/leyline"

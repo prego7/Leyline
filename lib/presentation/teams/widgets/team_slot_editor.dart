@@ -4,8 +4,8 @@ import 'package:leyline/domain/models/models.dart';
 import 'package:leyline/generated/l10n.dart';
 import 'package:leyline/presentation/shared/styles.dart';
 
-/// Редактор одного слота отряда: персонаж, прокачка, оружие, 5 артефактов.
-/// Мутирует [TeamSlot] на месте (setState внутри себя).
+/// Editor for a single team slot: character, progression, weapon, 5 artifacts.
+/// Mutates [TeamSlot] in place (setState handled internally).
 class TeamSlotEditor extends StatefulWidget {
   final TeamSlot slot;
   final List<CharacterCardModel> characters;

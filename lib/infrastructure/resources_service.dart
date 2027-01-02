@@ -45,10 +45,10 @@ class ResourceServiceImpl implements ResourceService {
     final dir = await getApplicationSupportDirectory();
 
     _tempPath = join(dir.path, _tempDirName);
-    // Leyline: оффлайн-режим первого запуска. Если рядом с приложением (или
-    // через переменную окружения LEYLINE_DATASET_DIR) найден датасет —
-    // используем его напрямую как источник ресурсов и помечаем ресурсы
-    // установленными, чтобы приложение работало без ресурс-сервера.
+    // Leyline: offline first-run mode. If a dataset is found next to the app
+    // (or via the LEYLINE_DATASET_DIR env var), use it directly as the asset
+    // source and mark resources as installed so the app runs without the
+    // resource server.
     final String? offlinePath = await _resolveOfflineDatasetDir();
     _assetsPath = offlinePath ?? join(dir.path, _tempAssetsDirName);
     await _deleteDirectoryIfExists(_tempPath);
@@ -67,8 +67,8 @@ class ResourceServiceImpl implements ResourceService {
     }
   }
 
-  /// Ищет локальный датасет: 1) переменная окружения LEYLINE_DATASET_DIR,
-  /// 2) папка dataset/ рядом с исполняемым файлом, 3) dataset/ в рабочем каталоге.
+  /// Resolves the local dataset: 1) LEYLINE_DATASET_DIR env var,
+  /// 2) a dataset/ folder next to the executable, 3) a dataset/ folder in the cwd.
   Future<String?> _resolveOfflineDatasetDir() async {
     final candidates = <String>[
       Platform.environment['LEYLINE_DATASET_DIR']?.trim() ?? '',
@@ -83,8 +83,8 @@ class ResourceServiceImpl implements ResourceService {
     return null;
   }
 
-  /// Помечает ресурсы как установленные, чтобы `checkForUpdates` не требовал
-  /// сеть/загрузку (см. `_canCheckForUpdates` в этом же файле).
+  /// Marks resources as installed so `checkForUpdates` does not require
+  /// network/downloads (see `_canCheckForUpdates` in this file).
   Future<void> _markOfflineResourcesReady() async {
     if (_settingsService.resourceVersion < Env.minResourceVersion) {
       _settingsService.resourceVersion = Env.minResourceVersion;

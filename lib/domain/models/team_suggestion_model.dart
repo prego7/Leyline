@@ -3,17 +3,17 @@ import 'package:leyline/domain/enums/enums.dart';
 
 part 'team_suggestion_model.freezed.dart';
 
-/// Результат детерминированного анализа отряда (без LLM).
+/// Result of the deterministic team analysis (no LLM).
 @freezed
 abstract class TeamSuggestionModel with _$TeamSuggestionModel {
   const factory TeamSuggestionModel({
-    /// Оценка от 0 до 100.
+    /// Score from 0 to 100.
     required int score,
 
-    /// Активные элементальные резонансы (стихии, которых >= 2).
+    /// Active elemental resonances (elements with count >= 2).
     required List<ElementType> resonances,
 
-    /// Доступные элементальные реакции.
+    /// Available elemental reactions.
     required List<ElementReactionType> reactions,
 
     required bool hasDps,

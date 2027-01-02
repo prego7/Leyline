@@ -4,7 +4,7 @@ import 'package:leyline/domain/models/models.dart';
 import 'package:leyline/domain/services/genshin_service.dart';
 import 'package:leyline/domain/services/team_advisor_service.dart';
 
-/// Детерминированный движок: резонансы, реакции, покрытие ролей, оценка.
+/// Deterministic engine: resonances, reactions, role coverage, score.
 class TeamAdvisorServiceImpl implements TeamAdvisorService {
   final GenshinService _genshin;
 

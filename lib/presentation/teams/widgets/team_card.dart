@@ -10,7 +10,7 @@ import 'package:leyline/presentation/shared/dialogs/confirm_dialog.dart';
 import 'package:leyline/presentation/shared/styles.dart';
 import 'package:leyline/presentation/teams/team_form_page.dart';
 
-/// Карточка отряда на экране списка.
+/// A team card on the list screen.
 class TeamCard extends StatelessWidget {
   final Team team;
   final Map<String, CharacterCardModel> charactersByKey;

@@ -9,9 +9,10 @@ import 'package:leyline/presentation/settings/widgets/settings_card.dart';
 import 'package:leyline/presentation/shared/dialogs/confirm_dialog.dart';
 import 'package:leyline/presentation/shared/utils/toast_utils.dart';
 
-/// Экспорт/импорт настроек и данных (JSON).
-/// Перенос между инстансами приложения: «настройки» и «данные» — отдельно
-/// или вместе. Временные подписи на русском (локализация — позже).
+/// Export/import of settings and data (JSON).
+/// Transfer between app instances: "settings" and "data" — together or
+/// separately. (Full localization lives in the l10n layer; this card keeps
+/// simple English labels for now.)
 class ExportImportSettingsCard extends StatelessWidget {
   static const List<AppBackupDataType> _allDataTypes = [
     AppBackupDataType.inventory,
@@ -21,6 +22,7 @@ class ExportImportSettingsCard extends StatelessWidget {
     AppBackupDataType.gameCodes,
     AppBackupDataType.notifications,
     AppBackupDataType.wishSimulator,
+    AppBackupDataType.teams,
   ];
 
   const ExportImportSettingsCard({super.key});
@@ -34,7 +36,7 @@ class ExportImportSettingsCard extends StatelessWidget {
     try {
       final json = await getIt<BackupRestoreService>().exportToJson(dataTypes);
       final path = await FilePicker.platform.saveFile(
-        dialogTitle: 'Экспорт «Leyline»',
+        dialogTitle: 'Export Leyline',
         fileName: 'leyline_export.json',
         type: FileType.custom,
         allowedExtensions: ['json'],
@@ -45,11 +47,11 @@ class ExportImportSettingsCard extends StatelessWidget {
       }
       await File(path).writeAsString(json);
       if (context.mounted) {
-        ToastUtils.showSucceedToast(toast, 'Экспорт завершён: $path');
+        ToastUtils.showSucceedToast(toast, 'Export finished: $path');
       }
     } catch (e) {
       if (context.mounted) {
-        ToastUtils.showErrorToast(toast, 'Ошибка экспорта: $e');
+        ToastUtils.showErrorToast(toast, 'Export error: $e');
       }
     }
   }
@@ -57,7 +59,7 @@ class ExportImportSettingsCard extends StatelessWidget {
   Future<void> _import(BuildContext context) async {
     final toast = ToastUtils.of(context);
     final result = await FilePicker.platform.pickFiles(
-      dialogTitle: 'Импорт «Leyline»',
+      dialogTitle: 'Import Leyline',
       type: FileType.custom,
       allowedExtensions: ['json'],
       lockParentWindow: true,
@@ -74,12 +76,12 @@ class ExportImportSettingsCard extends StatelessWidget {
       showDialog<void>(
         context: context,
         builder: (ctx) => ConfirmDialog(
-          title: 'Импорт',
-          content: 'Восстановить настройки и данные из выбранного файла?',
+          title: 'Import',
+          content: 'Restore settings and data from the selected file?',
           onOk: () async {
             final ok = await getIt<BackupRestoreService>().importJson(json, [...AppBackupDataType.values]);
             if (ctx.mounted) {
-              ToastUtils.showSucceedToast(toast, ok ? 'Импорт завершён' : 'Ошибка импорта');
+              ToastUtils.showSucceedToast(toast, ok ? 'Import finished' : 'Import error');
             }
           },
         ),
@@ -97,13 +99,13 @@ class ExportImportSettingsCard extends StatelessWidget {
             children: [
               Icon(Icons.import_export),
               SizedBox(width: 5),
-              Text('Экспорт / Импорт', style: TextStyle(fontSize: 18)),
+              Text('Export / Import', style: TextStyle(fontSize: 18)),
             ],
           ),
           const Padding(
             padding: EdgeInsets.only(top: 4),
             child: Text(
-              'Перенос между устройствами: настройки и данные — вместе или по отдельности.',
+              'Transfer between devices: settings and data — together or separately.',
               style: TextStyle(color: Colors.grey, fontSize: 12),
             ),
           ),
@@ -114,19 +116,19 @@ class ExportImportSettingsCard extends StatelessWidget {
             children: [
               FilledButton.tonal(
                 onPressed: () => _export(context, withSettings: true, withData: false),
-                child: const Text('Экспорт настроек'),
+                child: const Text('Export settings'),
               ),
               FilledButton.tonal(
                 onPressed: () => _export(context, withSettings: false, withData: true),
-                child: const Text('Экспорт данных'),
+                child: const Text('Export data'),
               ),
               FilledButton.tonal(
                 onPressed: () => _export(context, withSettings: true, withData: true),
-                child: const Text('Экспорт всего'),
+                child: const Text('Export all'),
               ),
               FilledButton(
                 onPressed: () => _import(context),
-                child: const Text('Импорт из файла'),
+                child: const Text('Import from file'),
               ),
             ],
           ),

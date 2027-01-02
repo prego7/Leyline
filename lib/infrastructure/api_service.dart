@@ -16,16 +16,16 @@ class _AppAgentClient extends http.BaseClient {
 
   _AppAgentClient() {
     final sc = SecurityContext.defaultContext;
-    // Leyline: сертификаты клиента/секреты опциональны. В dev/offline-режиме
-    // их может не быть — не роняем старт приложения (см. README оригинала:
-    // в dev эти строки приходилось комментировать).
+    // Leyline: client certificates/secrets are optional. In dev/offline mode
+    // they may be absent — do not crash the app at startup (see the original
+    // README: in dev these lines had to be commented out).
     try {
       final publicKeyBytes = utf8.encode(utf8.decode(base64.decode(Env.publicKey)));
       final privateKeyBytes = utf8.encode(utf8.decode(base64.decode(Env.privateKey)));
       sc.useCertificateChainBytes(publicKeyBytes);
       sc.usePrivateKeyBytes(privateKeyBytes);
     } catch (_) {
-      // no op: без ключей работаем без клиентского сертификата
+      // no op: without keys we simply work without a client certificate
     }
     try {
       //https://github.com/dart-lang/http/issues/627

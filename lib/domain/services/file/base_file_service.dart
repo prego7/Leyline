@@ -11,8 +11,8 @@ abstract class BaseFileService {
   TranslationFileService get translations;
 
   Future<Map<String, dynamic>> readJson(String assetPath) async {
-    // Leyline: разбираем JSON во фоновом изоляте, чтобы не «замораживать» UI
-    // при старте (файлы баз — по несколько сотен КБ — мегабайт).
+    // Leyline: parse JSON in a background isolate so the UI does not freeze
+    // at startup (database files are a few hundred KB to a megabyte each).
     return Isolate.run(() {
       final file = File(assetPath);
       final jsonString = file.readAsStringSync();
